@@ -183,7 +183,7 @@ See [license.txt](license.txt) for details.
 For issues, questions, or contributions:
 
 - **GitHub Issues**: [https://github.com/Kunalgadgi/metal-casting-foundry/issues](https://github.com/Kunalgadgi/metal-casting-foundry/issues)
-- **Email**: info@edcons.com
+- **Email**: gadgikunal202@gmail.com
 
 ## Changelog
 
