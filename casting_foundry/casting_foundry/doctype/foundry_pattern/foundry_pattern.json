@@ -1,0 +1,352 @@
+{
+ "actions": [],
+ "autoname": "field:pattern_code",
+ "creation": "2026-12-09 08:26:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "pattern_code",
+  "_cb_compact_1",
+  "pattern_name",
+  "_cb_compact_2",
+  "item",
+  "_cb_compact_3",
+  "marking",
+  "_sb_compact_1",
+  "ownership",
+  "_cb_compact_4",
+  "customer",
+  "_cb_compact_5",
+  "status",
+  "_cb_compact_6",
+  "condition",
+  "section_break_life",
+  "capacity_per_mould",
+  "_cb_compact_7",
+  "max_life_pours",
+  "_cb_compact_8",
+  "usage_count",
+  "_cb_compact_9",
+  "reserved_sales_order",
+  "_sb_compact_2",
+  "manufacturing_cost",
+  "section_break_repairs",
+  "repair_history",
+  "_sb_compact_3",
+  "master_list_section",
+  "receiving_qty",
+  "_cb_compact_10",
+  "unit",
+  "_cb_compact_11",
+  "receiving_date",
+  "_cb_compact_12",
+  "pattern_material",
+  "_sb_compact_4",
+  "pattern_weight_kg",
+  "_cb_compact_13",
+  "casting_required_qty",
+  "_cb_compact_14",
+  "return_qty",
+  "_cb_compact_15",
+  "balance_qty",
+  "_sb_compact_5",
+  "return_date",
+  "_cb_compact_16",
+  "challan_no",
+  "_sb_compact_6",
+  "remarks"
+ ],
+ "fields": [
+  {
+   "fieldname": "pattern_code",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Pattern Code",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "_cb_compact_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "pattern_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Pattern Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_cb_compact_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "item",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Item",
+   "options": "Item",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_cb_compact_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "marking",
+   "fieldtype": "Data",
+   "label": "Marking"
+  },
+  {
+   "fieldname": "_sb_compact_1",
+   "fieldtype": "Section Break"
+  },
+  {
+   "default": "Company",
+   "fieldname": "ownership",
+   "fieldtype": "Select",
+   "label": "Ownership",
+   "options": "Company\nCustomer"
+  },
+  {
+   "fieldname": "_cb_compact_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "label": "Customer",
+   "options": "Customer"
+  },
+  {
+   "fieldname": "_cb_compact_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Available",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Status",
+   "options": "Available\nReserved\nUnder Repair\nRetired"
+  },
+  {
+   "fieldname": "_cb_compact_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Good",
+   "fieldname": "condition",
+   "fieldtype": "Select",
+   "label": "Condition",
+   "options": "Good\nNeeds Repair\nDamaged"
+  },
+  {
+   "fieldname": "section_break_life",
+   "fieldtype": "Section Break",
+   "label": "Capacity & Life"
+  },
+  {
+   "default": "1",
+   "fieldname": "capacity_per_mould",
+   "fieldtype": "Int",
+   "label": "Capacity Per Mould"
+  },
+  {
+   "fieldname": "_cb_compact_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "1000",
+   "fieldname": "max_life_pours",
+   "fieldtype": "Int",
+   "label": "Max Life (Pours)"
+  },
+  {
+   "fieldname": "_cb_compact_8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "usage_count",
+   "fieldtype": "Int",
+   "label": "Usage Count",
+   "read_only": 1
+  },
+  {
+   "fieldname": "_cb_compact_9",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "reserved_sales_order",
+   "fieldtype": "Link",
+   "label": "Reserved Sales Order",
+   "options": "Sales Order",
+   "read_only": 1
+  },
+  {
+   "fieldname": "_sb_compact_2",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "manufacturing_cost",
+   "fieldtype": "Currency",
+   "label": "Manufacturing Cost"
+  },
+  {
+   "fieldname": "section_break_repairs",
+   "fieldtype": "Section Break",
+   "label": "Repair History"
+  },
+  {
+   "fieldname": "repair_history",
+   "fieldtype": "Table",
+   "label": "Repair History",
+   "options": "Foundry Pattern Repair"
+  },
+  {
+   "fieldname": "_sb_compact_3",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "master_list_section",
+   "fieldtype": "Section Break",
+   "label": "Pattern Receipt & Return Register",
+   "collapsible": 1
+  },
+  {
+   "fieldname": "receiving_qty",
+   "fieldtype": "Float",
+   "label": "Receiving Qty"
+  },
+  {
+   "fieldname": "_cb_compact_10",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "unit",
+   "fieldtype": "Link",
+   "label": "Unit",
+   "options": "UOM"
+  },
+  {
+   "fieldname": "_cb_compact_11",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "receiving_date",
+   "fieldtype": "Date",
+   "label": "Receiving Date"
+  },
+  {
+   "fieldname": "_cb_compact_12",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "pattern_material",
+   "fieldtype": "Select",
+   "label": "Pattern Material",
+   "options": "\nWood\nAluminium\nCast Iron\nResin\nSteel\nOther"
+  },
+  {
+   "fieldname": "_sb_compact_4",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "pattern_weight_kg",
+   "fieldtype": "Float",
+   "label": "Pattern Weight (KG)"
+  },
+  {
+   "fieldname": "_cb_compact_13",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "casting_required_qty",
+   "fieldtype": "Int",
+   "label": "Casting Required Qty"
+  },
+  {
+   "fieldname": "_cb_compact_14",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "return_qty",
+   "fieldtype": "Float",
+   "label": "Return Qty"
+  },
+  {
+   "fieldname": "_cb_compact_15",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "balance_qty",
+   "fieldtype": "Float",
+   "label": "Balance Qty",
+   "read_only": 1
+  },
+  {
+   "fieldname": "_sb_compact_5",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "return_date",
+   "fieldtype": "Date",
+   "label": "Return Date"
+  },
+  {
+   "fieldname": "_cb_compact_16",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "challan_no",
+   "fieldtype": "Data",
+   "label": "Challan No."
+  },
+  {
+   "fieldname": "_sb_compact_6",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-12-09 08:26:00.000000",
+ "modified_by": "Administrator",
+ "module": "Casting Foundry",
+ "name": "Foundry Pattern",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Manufacturing User",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

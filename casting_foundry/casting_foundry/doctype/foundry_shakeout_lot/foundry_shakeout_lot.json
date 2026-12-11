@@ -1,0 +1,446 @@
+{
+ "actions": [],
+ "autoname": "naming_series:",
+ "creation": "2026-12-09 08:32:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "naming_series",
+  "_cb_compact_1",
+  "heat",
+  "_cb_compact_2",
+  "pouring_entry",
+  "_cb_compact_3",
+  "work_order",
+  "_sb_compact_1",
+  "sales_order",
+  "_cb_compact_4",
+  "casting_lot_number",
+  "_cb_compact_5",
+  "good_castings",
+  "_cb_compact_6",
+  "rejected_castings",
+  "_sb_compact_2",
+  "runner_riser_kg",
+  "_cb_compact_7",
+  "reclaimed_sand_kg",
+  "_cb_compact_8",
+  "rejected_disposition",
+  "_cb_compact_9",
+  "amended_from",
+  "far_inspection_section",
+  "inspection_date",
+  "_cb_compact_10",
+  "customer",
+  "_cb_compact_11",
+  "item",
+  "_cb_compact_12",
+  "moulder",
+  "_sb_compact_3",
+  "pending_old_qty",
+  "_cb_compact_13",
+  "day_cast_qty",
+  "_cb_compact_14",
+  "night_cast_qty",
+  "_cb_compact_15",
+  "total_cast_qty",
+  "_sb_compact_4",
+  "received_qty",
+  "_cb_compact_16",
+  "pending_cf_qty",
+  "_cb_compact_17",
+  "pouring_rejection_qty",
+  "_cb_compact_18",
+  "shot_blast_rejection_qty",
+  "_sb_compact_5",
+  "total_rejection_qty",
+  "_cb_compact_19",
+  "good_cast_transferred_qty",
+  "_cb_compact_20",
+  "finish_qty",
+  "_cb_compact_21",
+  "pending_qty",
+  "_sb_compact_6",
+  "book_weight_kg",
+  "_cb_compact_22",
+  "weight_required_kg",
+  "_cb_compact_23",
+  "weight_found_kg",
+  "_cb_compact_24",
+  "prepared_by",
+  "_sb_compact_7",
+  "remarks"
+ ],
+ "fields": [
+  {
+   "default": "SHK-.YYYY.-.#####",
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "Series",
+   "options": "SHK-.YYYY.-.#####",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_cb_compact_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "heat",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Heat",
+   "options": "Foundry Heat",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_cb_compact_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "pouring_entry",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Pouring Entry",
+   "options": "Foundry Pouring Entry",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_cb_compact_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "work_order",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Work Order",
+   "options": "Work Order"
+  },
+  {
+   "fieldname": "_sb_compact_1",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "sales_order",
+   "fieldtype": "Link",
+   "label": "Sales Order",
+   "options": "Sales Order"
+  },
+  {
+   "fieldname": "_cb_compact_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "casting_lot_number",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Casting Lot Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "_cb_compact_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "good_castings",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Good Castings",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_cb_compact_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "rejected_castings",
+   "fieldtype": "Int",
+   "label": "Rejected Castings"
+  },
+  {
+   "fieldname": "_sb_compact_2",
+   "fieldtype": "Section Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "runner_riser_kg",
+   "fieldtype": "Float",
+   "label": "Runner & Riser (KG)"
+  },
+  {
+   "fieldname": "_cb_compact_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "reclaimed_sand_kg",
+   "fieldtype": "Float",
+   "label": "Reclaimed Sand (KG)"
+  },
+  {
+   "fieldname": "_cb_compact_8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "rejected_disposition",
+   "fieldtype": "Select",
+   "label": "Rejected Disposition",
+   "options": "\nRemelting\nRework\nDisposal"
+  },
+  {
+   "fieldname": "_cb_compact_9",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Foundry Shakeout Lot",
+   "print_hide": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "far_inspection_section",
+   "fieldtype": "Section Break",
+   "label": "First Line Inspection (FAR) & Weight Log",
+   "collapsible": 1
+  },
+  {
+   "fieldname": "inspection_date",
+   "fieldtype": "Date",
+   "label": "Date",
+   "default": "Today"
+  },
+  {
+   "fieldname": "_cb_compact_10",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "label": "Customer",
+   "options": "Customer"
+  },
+  {
+   "fieldname": "_cb_compact_11",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "item",
+   "fieldtype": "Link",
+   "label": "Item",
+   "options": "Item"
+  },
+  {
+   "fieldname": "_cb_compact_12",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "moulder",
+   "fieldtype": "Link",
+   "label": "Moulder",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "_sb_compact_3",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "pending_old_qty",
+   "fieldtype": "Int",
+   "label": "Pending Old Qty (A)"
+  },
+  {
+   "fieldname": "_cb_compact_13",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "day_cast_qty",
+   "fieldtype": "Int",
+   "label": "Day Cast Qty (B)"
+  },
+  {
+   "fieldname": "_cb_compact_14",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "night_cast_qty",
+   "fieldtype": "Int",
+   "label": "Night Cast Qty (C)"
+  },
+  {
+   "fieldname": "_cb_compact_15",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "total_cast_qty",
+   "fieldtype": "Int",
+   "label": "Total Cast Qty (D=A+B+C)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "_sb_compact_4",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "received_qty",
+   "fieldtype": "Int",
+   "label": "Received Qty (E)"
+  },
+  {
+   "fieldname": "_cb_compact_16",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "pending_cf_qty",
+   "fieldtype": "Int",
+   "label": "Pending Qty C/F (F=D-E)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "_cb_compact_17",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "pouring_rejection_qty",
+   "fieldtype": "Int",
+   "label": "Pouring Rejection (G)"
+  },
+  {
+   "fieldname": "_cb_compact_18",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "shot_blast_rejection_qty",
+   "fieldtype": "Int",
+   "label": "Shot Blast Rejection (H)"
+  },
+  {
+   "fieldname": "_sb_compact_5",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "total_rejection_qty",
+   "fieldtype": "Int",
+   "label": "Total Rejection (I=G+H)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "_cb_compact_19",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "good_cast_transferred_qty",
+   "fieldtype": "Int",
+   "label": "Good Cast Transferred (J)"
+  },
+  {
+   "fieldname": "_cb_compact_20",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "finish_qty",
+   "fieldtype": "Int",
+   "label": "Finish Qty"
+  },
+  {
+   "fieldname": "_cb_compact_21",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "pending_qty",
+   "fieldtype": "Int",
+   "label": "Pending Qty"
+  },
+  {
+   "fieldname": "_sb_compact_6",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "book_weight_kg",
+   "fieldtype": "Float",
+   "label": "Book Weight (KG)"
+  },
+  {
+   "fieldname": "_cb_compact_22",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "weight_required_kg",
+   "fieldtype": "Float",
+   "label": "Weight Required (KG)"
+  },
+  {
+   "fieldname": "_cb_compact_23",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "weight_found_kg",
+   "fieldtype": "Float",
+   "label": "Weight Found (KG)"
+  },
+  {
+   "fieldname": "_cb_compact_24",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "prepared_by",
+   "fieldtype": "Link",
+   "label": "Prepared By",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "_sb_compact_7",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-12-09 08:32:00.000000",
+ "modified_by": "Administrator",
+ "module": "Casting Foundry",
+ "name": "Foundry Shakeout Lot",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "amend": 1,
+   "cancel": 1,
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "amend": 1,
+   "cancel": 1,
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Manufacturing User",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

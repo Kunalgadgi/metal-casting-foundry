@@ -1,0 +1,82 @@
+{
+ "actions": [],
+ "creation": "2026-12-09 08:30:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "item",
+  "warehouse",
+  "batch_no",
+  "customer_material",
+  "planned_kg",
+  "actual_weighed_kg",
+  "material_category",
+  "remarks"
+ ],
+ "fields": [
+  {
+   "fieldname": "item",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Raw Material Item",
+   "options": "Item",
+   "reqd": 1
+  },
+  {
+   "fieldname": "warehouse",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Warehouse",
+   "options": "Warehouse"
+  },
+  {
+   "fieldname": "batch_no",
+   "fieldtype": "Link",
+   "label": "Batch No",
+   "options": "Batch"
+  },
+  {
+   "fieldname": "customer_material",
+   "fieldtype": "Link",
+   "label": "Customer Material",
+   "options": "Foundry Customer Material"
+  },
+  {
+   "fieldname": "planned_kg",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Planned (KG)"
+  },
+  {
+   "fieldname": "actual_weighed_kg",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Actual Weighed (KG)",
+   "reqd": 1
+  },
+  {
+   "fieldname": "material_category",
+   "fieldtype": "Select",
+   "label": "Material Category",
+   "options": "\nPig Iron\nDI Return\nCI Return\nM/S Return\nOthers Return\nCarboriser\nFerro Mn\nFerro Silicon\nFe Si Mg\nInoculant\nAluminium\nFe Si Cr\nC.I. Scrap\nHard Coke New\nHard Coke Burnt\nLime Stone\nOthers"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-12-09 08:30:00.000000",
+ "modified_by": "Administrator",
+ "module": "Casting Foundry",
+ "name": "Foundry Charge Allocation",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

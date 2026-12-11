@@ -1,0 +1,367 @@
+{
+ "actions": [],
+ "autoname": "naming_series:",
+ "creation": "2026-12-09 08:32:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "naming_series",
+  "_cb_compact_1",
+  "operation",
+  "_cb_compact_2",
+  "casting_lot",
+  "_cb_compact_3",
+  "work_order",
+  "_sb_compact_1",
+  "sales_order",
+  "_cb_compact_4",
+  "operator",
+  "_cb_compact_5",
+  "machine_id",
+  "_cb_compact_6",
+  "input_qty",
+  "_sb_compact_2",
+  "accepted_qty",
+  "_cb_compact_7",
+  "rejected_qty",
+  "_cb_compact_8",
+  "qc_inspector",
+  "_cb_compact_9",
+  "qc_result",
+  "_sb_compact_3",
+  "amended_from",
+  "operation_log_section",
+  "operation_date",
+  "_cb_compact_10",
+  "manpower_involved",
+  "_cb_compact_11",
+  "working_hours",
+  "_cb_compact_12",
+  "from_time",
+  "_sb_compact_4",
+  "to_time",
+  "_cb_compact_13",
+  "item",
+  "_cb_compact_14",
+  "std_weight_kg",
+  "_cb_compact_15",
+  "total_qty_pcs",
+  "_sb_compact_5",
+  "total_qty_kg",
+  "_cb_compact_16",
+  "work_number",
+  "_cb_compact_17",
+  "job_description",
+  "_cb_compact_18",
+  "weight_per_pc_kg",
+  "_sb_compact_6",
+  "remarks"
+ ],
+ "fields": [
+  {
+   "default": "FOP-.YYYY.-.#####",
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "Series",
+   "options": "FOP-.YYYY.-.#####",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_cb_compact_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "operation",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Operation",
+   "options": "Visual Inspection\nShot Blasting\nGrinding\nWelding / Repair\nHeat Treatment\nPainting",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_cb_compact_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "casting_lot",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Casting Lot",
+   "options": "Foundry Shakeout Lot",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_cb_compact_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "casting_lot.work_order",
+   "fieldname": "work_order",
+   "fieldtype": "Link",
+   "label": "Work Order",
+   "options": "Work Order",
+   "read_only": 1
+  },
+  {
+   "fieldname": "_sb_compact_1",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fetch_from": "casting_lot.sales_order",
+   "fieldname": "sales_order",
+   "fieldtype": "Link",
+   "label": "Sales Order",
+   "options": "Sales Order",
+   "read_only": 1
+  },
+  {
+   "fieldname": "_cb_compact_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "operator",
+   "fieldtype": "Link",
+   "label": "Operator",
+   "options": "Employee",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_cb_compact_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "machine_id",
+   "fieldtype": "Data",
+   "label": "Machine / Furnace"
+  },
+  {
+   "fieldname": "_cb_compact_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "input_qty",
+   "fieldtype": "Int",
+   "label": "Input Qty",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_sb_compact_2",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "accepted_qty",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Accepted Qty"
+  },
+  {
+   "fieldname": "_cb_compact_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "rejected_qty",
+   "fieldtype": "Int",
+   "label": "Rejected Qty"
+  },
+  {
+   "fieldname": "_cb_compact_8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "qc_inspector",
+   "fieldtype": "Link",
+   "label": "QC Inspector",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "_cb_compact_9",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Pending",
+   "fieldname": "qc_result",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "QC Result",
+   "options": "Pending\nApproved\nRejected"
+  },
+  {
+   "fieldname": "_sb_compact_3",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Foundry Operation Entry",
+   "print_hide": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "operation_log_section",
+   "fieldtype": "Section Break",
+   "label": "Shot Blasting & Grinding Log Details",
+   "collapsible": 1
+  },
+  {
+   "fieldname": "operation_date",
+   "fieldtype": "Date",
+   "label": "Date",
+   "default": "Today"
+  },
+  {
+   "fieldname": "_cb_compact_10",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "manpower_involved",
+   "fieldtype": "Int",
+   "label": "Manpower Involved"
+  },
+  {
+   "fieldname": "_cb_compact_11",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "working_hours",
+   "fieldtype": "Float",
+   "label": "Working Hours"
+  },
+  {
+   "fieldname": "_cb_compact_12",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "from_time",
+   "fieldtype": "Time",
+   "label": "From Time"
+  },
+  {
+   "fieldname": "_sb_compact_4",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "to_time",
+   "fieldtype": "Time",
+   "label": "To Time"
+  },
+  {
+   "fieldname": "_cb_compact_13",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "item",
+   "fieldtype": "Link",
+   "label": "Item",
+   "options": "Item"
+  },
+  {
+   "fieldname": "_cb_compact_14",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "std_weight_kg",
+   "fieldtype": "Float",
+   "label": "Std. Weight (KG)"
+  },
+  {
+   "fieldname": "_cb_compact_15",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "total_qty_pcs",
+   "fieldtype": "Int",
+   "label": "Total Qty (Pcs)"
+  },
+  {
+   "fieldname": "_sb_compact_5",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "total_qty_kg",
+   "fieldtype": "Float",
+   "label": "Total Qty (KG)"
+  },
+  {
+   "fieldname": "_cb_compact_16",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "work_number",
+   "fieldtype": "Data",
+   "label": "W/N"
+  },
+  {
+   "fieldname": "_cb_compact_17",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "job_description",
+   "fieldtype": "Data",
+   "label": "Job"
+  },
+  {
+   "fieldname": "_cb_compact_18",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "weight_per_pc_kg",
+   "fieldtype": "Float",
+   "label": "Weight / Pc (KG)"
+  },
+  {
+   "fieldname": "_sb_compact_6",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-12-09 08:32:00.000000",
+ "modified_by": "Administrator",
+ "module": "Casting Foundry",
+ "name": "Foundry Operation Entry",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "amend": 1,
+   "cancel": 1,
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "amend": 1,
+   "cancel": 1,
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Manufacturing User",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

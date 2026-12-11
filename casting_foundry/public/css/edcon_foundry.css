@@ -1,0 +1,185 @@
+/* EDCon Foundry Industrial Theme & Shop-Floor Stepper Styling */
+.foundry-tower {
+	background: #0b1120;
+	border-radius: 12px;
+	color: #e2e8f0;
+}
+[data-page-route="Workspaces/EDCon Foundry"] .widget.shortcut-widget-box {
+	border-left: 3px solid #f97316;
+}
+
+.edcon-sf-wrap {
+	padding: 16px;
+	max-width: 1280px;
+	margin: 0 auto;
+}
+.edcon-sf-topbar {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 10px;
+	padding: 10px 14px;
+	background: #ffffff;
+	border: 1px solid #e5e7eb;
+	border-radius: 10px;
+	margin-bottom: 12px;
+}
+.edcon-sf-company-badge {
+	font-size: 13px;
+	color: #374151;
+}
+.edcon-sf-actions {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 6px;
+}
+.sf-pill-btn {
+	border-radius: 8px;
+	padding: 6px 13px;
+	font-size: 12px;
+	font-weight: 600;
+	border: 1px solid #e5e7eb;
+	cursor: pointer;
+	transition: all 0.15s ease;
+}
+.sf-pill-btn:disabled {
+	opacity: 0.45;
+	cursor: not-allowed;
+}
+.sf-pill-light {
+	background: #f3f4f6;
+	color: #1f2937;
+}
+.sf-pill-light:hover:not(:disabled) {
+	background: #e5e7eb;
+}
+.sf-pill-dark {
+	background: #111827;
+	color: #ffffff;
+	border-color: #111827;
+}
+.sf-pill-dark:hover:not(:disabled) {
+	background: #1f2937;
+}
+
+.edcon-sf-stepper {
+	display: flex;
+	align-items: center;
+	flex-wrap: nowrap;
+	overflow-x: auto;
+	gap: 6px;
+	padding: 10px 14px;
+	background: #f9fafb;
+	border: 1px solid #e5e7eb;
+	border-radius: 10px;
+	margin-bottom: 12px;
+}
+.sf-bar-label {
+	font-size: 12px;
+	font-weight: 600;
+	color: #4b5563;
+	margin-right: 6px;
+	white-space: nowrap;
+}
+.sf-step-pill {
+	background: #ffffff;
+	color: #111827;
+	border: 1px solid #e5e7eb;
+	border-radius: 999px;
+	padding: 6px 13px;
+	font-size: 12px;
+	white-space: nowrap;
+	cursor: pointer;
+	transition: all 0.15s ease;
+}
+.sf-step-pill.active {
+	background: #111827;
+	color: #ffffff;
+	border-color: #111827;
+}
+.sf-step-pill.locked {
+	opacity: 0.48;
+	cursor: not-allowed;
+}
+.sf-step-pill .sf-ref {
+	font-size: 10px;
+	opacity: 0.72;
+	margin-left: 3px;
+}
+.sf-sep {
+	color: #9ca3af;
+	font-size: 14px;
+	user-select: none;
+}
+
+.edcon-sf-progress-meta {
+	display: flex;
+	justify-content: space-between;
+	font-size: 12px;
+	color: #4b5563;
+	margin-bottom: 8px;
+	padding: 0 2px;
+}
+.edcon-sf-card {
+	background: #ffffff;
+	border: 1px solid #e5e7eb;
+	border-radius: 12px;
+	padding: 20px;
+	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+.edcon-sf-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+	gap: 14px;
+}
+.edcon-sf-field label {
+	display: block;
+	font-size: 12px;
+	font-weight: 600;
+	color: #374151;
+	margin-bottom: 5px;
+}
+
+/* Compact 4-column Foundry Form Layout */
+.form-layout .form-section {
+	padding: 8px 12px !important;
+	margin-bottom: 6px !important;
+}
+
+.form-layout .section-head {
+	padding: 6px 0 4px 0 !important;
+	margin-bottom: 6px !important;
+	font-size: 13px !important;
+}
+
+.form-layout .form-column {
+	padding-left: 6px !important;
+	padding-right: 6px !important;
+}
+
+.form-layout .frappe-control {
+	margin-bottom: 6px !important;
+}
+
+.form-layout .frappe-control .control-label {
+	margin-bottom: 2px !important;
+	font-size: 11px !important;
+}
+
+.form-layout .frappe-control .control-input,
+.form-layout .frappe-control input.form-control,
+.form-layout .frappe-control select.form-control,
+.form-layout .frappe-control .like-disabled-input {
+	min-height: 28px !important;
+	height: 28px !important;
+	padding: 3px 8px !important;
+	font-size: 12px !important;
+}
+
+.form-layout .frappe-control textarea.form-control {
+	min-height: 54px !important;
+	padding: 4px 8px !important;
+	font-size: 12px !important;
+}

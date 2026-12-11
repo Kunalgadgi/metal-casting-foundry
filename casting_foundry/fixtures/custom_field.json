@@ -1,0 +1,86 @@
+[
+ {
+  "doctype": "Custom Field",
+  "dt": "Sales Order",
+  "fieldname": "foundry_order_structure",
+  "fieldtype": "Select",
+  "insert_after": "delivery_date",
+  "label": "Foundry Order Structure",
+  "module": "Casting Foundry",
+  "name": "Sales Order-foundry_order_structure",
+  "options": "Marking-wise\nSet-wise"
+ },
+ {
+  "doctype": "Custom Field",
+  "dt": "Sales Order",
+  "fieldname": "foundry_customer_supplied_metal",
+  "fieldtype": "Check",
+  "insert_after": "foundry_order_structure",
+  "label": "Customer-Supplied Metal",
+  "module": "Casting Foundry",
+  "name": "Sales Order-foundry_customer_supplied_metal"
+ },
+ {
+  "doctype": "Custom Field",
+  "dt": "Sales Order Item",
+  "fieldname": "foundry_marking",
+  "fieldtype": "Data",
+  "insert_after": "item_name",
+  "label": "Customer Marking",
+  "module": "Casting Foundry",
+  "name": "Sales Order Item-foundry_marking"
+ },
+ {
+  "doctype": "Custom Field",
+  "dt": "Sales Order Item",
+  "fieldname": "foundry_set_id",
+  "fieldtype": "Data",
+  "insert_after": "foundry_marking",
+  "label": "Set ID",
+  "module": "Casting Foundry",
+  "name": "Sales Order Item-foundry_set_id"
+ },
+ {
+  "doctype": "Custom Field",
+  "dt": "Sales Order Item",
+  "fieldname": "foundry_pattern",
+  "fieldtype": "Link",
+  "insert_after": "foundry_set_id",
+  "label": "Pattern Reference",
+  "module": "Casting Foundry",
+  "name": "Sales Order Item-foundry_pattern",
+  "options": "Foundry Pattern"
+ },
+ {
+  "doctype": "Custom Field",
+  "dt": "Work Order",
+  "fieldname": "foundry_pattern",
+  "fieldtype": "Link",
+  "insert_after": "production_item",
+  "label": "Foundry Pattern",
+  "module": "Casting Foundry",
+  "name": "Work Order-foundry_pattern",
+  "options": "Foundry Pattern"
+ },
+ {
+  "doctype": "Custom Field",
+  "dt": "Work Order",
+  "fieldname": "foundry_moulding_method",
+  "fieldtype": "Select",
+  "insert_after": "foundry_pattern",
+  "label": "Moulding Method",
+  "module": "Casting Foundry",
+  "name": "Work Order-foundry_moulding_method",
+  "options": "Machine Moulding\nManual Moulding"
+ },
+ {
+  "doctype": "Custom Field",
+  "dt": "Work Order",
+  "fieldname": "foundry_marking",
+  "fieldtype": "Data",
+  "insert_after": "foundry_moulding_method",
+  "label": "Customer Marking",
+  "module": "Casting Foundry",
+  "name": "Work Order-foundry_marking"
+ }
+]

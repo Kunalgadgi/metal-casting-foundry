@@ -1,0 +1,61 @@
+{
+ "actions": [],
+ "creation": "2026-12-09 08:26:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "repair_date",
+  "description",
+  "cost",
+  "repaired_by",
+  "qc_approved"
+ ],
+ "fields": [
+  {
+   "fieldname": "repair_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Repair Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Description",
+   "reqd": 1
+  },
+  {
+   "fieldname": "cost",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Repair Cost"
+  },
+  {
+   "fieldname": "repaired_by",
+   "fieldtype": "Link",
+   "label": "Repaired By",
+   "options": "Employee"
+  },
+  {
+   "default": "0",
+   "fieldname": "qc_approved",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "QC Approved"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-12-09 08:26:00.000000",
+ "modified_by": "Administrator",
+ "module": "Casting Foundry",
+ "name": "Foundry Pattern Repair",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

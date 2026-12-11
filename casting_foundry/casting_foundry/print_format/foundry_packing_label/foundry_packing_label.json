@@ -1,0 +1,22 @@
+{
+ "align_labels_right": 0,
+ "creation": "2026-12-09 09:05:00.000000",
+ "custom_format": 1,
+ "disabled": 0,
+ "doc_type": "Foundry Packing Entry",
+ "docstatus": 0,
+ "doctype": "Print Format",
+ "font_size": 12,
+ "html": "<div style=\"border:2px solid #0f172a;padding:12px;max-width:380px;font-family:sans-serif;\">\n  <h3 style=\"margin:0 0 8px 0;text-align:center;\">EDCons (MKS) PACKING LABEL</h3>\n  <table style=\"width:100%;font-size:12px;border-collapse:collapse;\">\n    <tr><td><b>Package No:</b></td><td>{{ doc.package_number }}</td></tr>\n    <tr><td><b>Sales Order:</b></td><td>{{ doc.sales_order }}</td></tr>\n    <tr><td><b>Casting Lot:</b></td><td>{{ doc.casting_lot }}</td></tr>\n    <tr><td><b>Item:</b></td><td>{{ doc.item }}</td></tr>\n    <tr><td><b>Quantity:</b></td><td>{{ doc.quantity }}</td></tr>\n    <tr><td><b>Weight (KG):</b></td><td>{{ doc.package_weight_kg or '-' }}</td></tr>\n  </table>\n  <div style=\"text-align:center;margin-top:10px;\">\n    <img src=\"https://api.qrserver.com/v1/create-qr-code/?size=110x110&data={{ doc.name }}|{{ doc.sales_order }}|{{ doc.casting_lot }}\" alt=\"QR\" />\n  </div>\n</div>",
+ "idx": 0,
+ "line_breaks": 0,
+ "modified": "2026-12-09 09:05:00.000000",
+ "modified_by": "Administrator",
+ "module": "Casting Foundry",
+ "name": "Foundry Packing Label",
+ "owner": "Administrator",
+ "print_format_builder": 0,
+ "print_format_type": "Jinja",
+ "show_section_headings": 0,
+ "standard": "Yes"
+}

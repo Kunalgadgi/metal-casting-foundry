@@ -1,0 +1,564 @@
+{
+ "actions": [],
+ "autoname": "naming_series:",
+ "creation": "2026-12-09 08:33:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "naming_series",
+  "_cb_compact_1",
+  "work_order",
+  "_cb_compact_2",
+  "casting_lot",
+  "_cb_compact_3",
+  "qty_offered",
+  "_sb_compact_1",
+  "dimensional_inspection",
+  "_cb_compact_4",
+  "marking_verified",
+  "_cb_compact_5",
+  "quantity_verified",
+  "_cb_compact_6",
+  "visual_qc",
+  "_sb_compact_2",
+  "qtm_status",
+  "_cb_compact_7",
+  "load_test_status",
+  "section_break_result",
+  "ready_for_packing",
+  "_cb_compact_8",
+  "approved_qty",
+  "_cb_compact_9",
+  "rejected_qty",
+  "_cb_compact_10",
+  "qc_inspector",
+  "_sb_compact_3",
+  "amended_from",
+  "visual_and_stock_section",
+  "inspection_date",
+  "_cb_compact_11",
+  "customer",
+  "_cb_compact_12",
+  "item",
+  "_cb_compact_13",
+  "moulder",
+  "_sb_compact_4",
+  "heat_code",
+  "_cb_compact_14",
+  "shrinkage_ok",
+  "_cb_compact_15",
+  "cold_shut_ok",
+  "_cb_compact_16",
+  "sandfall_ok",
+  "_sb_compact_5",
+  "mismatch_ok",
+  "_cb_compact_17",
+  "core_ok",
+  "_cb_compact_18",
+  "key_hole_bolt_sand_free",
+  "_cb_compact_19",
+  "fitment_and_rocking_ok",
+  "_sb_compact_6",
+  "setting_height_mm",
+  "_cb_compact_20",
+  "weight_kg",
+  "_cb_compact_21",
+  "old_finish_stock",
+  "_cb_compact_22",
+  "old_uf_stock",
+  "_sb_compact_7",
+  "casting_recd_uf",
+  "_cb_compact_23",
+  "total_uf_cast",
+  "_cb_compact_24",
+  "finishing_rejection",
+  "_cb_compact_25",
+  "net_good_cast",
+  "_sb_compact_8",
+  "finish_done_qty",
+  "_cb_compact_26",
+  "unfinished_stock",
+  "_cb_compact_27",
+  "despatch_qty",
+  "_cb_compact_28",
+  "finish_stock_in_hand",
+  "_sb_compact_9",
+  "total_stock_fin_uf",
+  "_cb_compact_29",
+  "setting_remarks",
+  "_cb_compact_30",
+  "prepared_by",
+  "_sb_compact_10",
+  "remarks"
+ ],
+ "fields": [
+  {
+   "default": "FQC-.YYYY.-.#####",
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "Series",
+   "options": "FQC-.YYYY.-.#####",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_cb_compact_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "work_order",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Work Order",
+   "options": "Work Order"
+  },
+  {
+   "fieldname": "_cb_compact_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "casting_lot",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Casting Lot",
+   "options": "Foundry Shakeout Lot",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_cb_compact_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "qty_offered",
+   "fieldtype": "Int",
+   "label": "Qty Offered",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_sb_compact_1",
+   "fieldtype": "Section Break"
+  },
+  {
+   "default": "Pass",
+   "fieldname": "dimensional_inspection",
+   "fieldtype": "Select",
+   "label": "Dimensional Inspection",
+   "options": "Pass\nFail"
+  },
+  {
+   "fieldname": "_cb_compact_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "marking_verified",
+   "fieldtype": "Check",
+   "label": "Marking Verified"
+  },
+  {
+   "fieldname": "_cb_compact_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "quantity_verified",
+   "fieldtype": "Check",
+   "label": "Quantity Verified"
+  },
+  {
+   "fieldname": "_cb_compact_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Pass",
+   "fieldname": "visual_qc",
+   "fieldtype": "Select",
+   "label": "Visual QC",
+   "options": "Pass\nFail"
+  },
+  {
+   "fieldname": "_sb_compact_2",
+   "fieldtype": "Section Break"
+  },
+  {
+   "default": "Pass",
+   "fieldname": "qtm_status",
+   "fieldtype": "Select",
+   "label": "QTM Status",
+   "options": "Pass\nFail\nN/A"
+  },
+  {
+   "fieldname": "_cb_compact_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Pass",
+   "fieldname": "load_test_status",
+   "fieldtype": "Select",
+   "label": "Load Test Status",
+   "options": "Pass\nFail\nN/A"
+  },
+  {
+   "fieldname": "section_break_result",
+   "fieldtype": "Section Break",
+   "label": "Final Approval"
+  },
+  {
+   "default": "0",
+   "fieldname": "ready_for_packing",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Ready for Packing"
+  },
+  {
+   "fieldname": "_cb_compact_8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "approved_qty",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Approved Qty"
+  },
+  {
+   "fieldname": "_cb_compact_9",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "rejected_qty",
+   "fieldtype": "Int",
+   "label": "Rejected Qty"
+  },
+  {
+   "fieldname": "_cb_compact_10",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "qc_inspector",
+   "fieldtype": "Link",
+   "label": "QC Inspector",
+   "options": "Employee",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_sb_compact_3",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Foundry Final QC",
+   "print_hide": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "visual_and_stock_section",
+   "fieldtype": "Section Break",
+   "label": "Visual Inspection & Finishing Stock Details",
+   "collapsible": 1
+  },
+  {
+   "fieldname": "inspection_date",
+   "fieldtype": "Date",
+   "label": "Date",
+   "default": "Today"
+  },
+  {
+   "fieldname": "_cb_compact_11",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "label": "Customer",
+   "options": "Customer"
+  },
+  {
+   "fieldname": "_cb_compact_12",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "item",
+   "fieldtype": "Link",
+   "label": "Item",
+   "options": "Item"
+  },
+  {
+   "fieldname": "_cb_compact_13",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "moulder",
+   "fieldtype": "Link",
+   "label": "Moulder",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "_sb_compact_4",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "heat_code",
+   "fieldtype": "Data",
+   "label": "Heat Code"
+  },
+  {
+   "fieldname": "_cb_compact_14",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "shrinkage_ok",
+   "fieldtype": "Check",
+   "label": "Shrinkage OK"
+  },
+  {
+   "fieldname": "_cb_compact_15",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "cold_shut_ok",
+   "fieldtype": "Check",
+   "label": "Cold Shut OK"
+  },
+  {
+   "fieldname": "_cb_compact_16",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "sandfall_ok",
+   "fieldtype": "Check",
+   "label": "Sandfall OK"
+  },
+  {
+   "fieldname": "_sb_compact_5",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "mismatch_ok",
+   "fieldtype": "Check",
+   "label": "Mismatch OK"
+  },
+  {
+   "fieldname": "_cb_compact_17",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "core_ok",
+   "fieldtype": "Check",
+   "label": "Core OK"
+  },
+  {
+   "fieldname": "_cb_compact_18",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "key_hole_bolt_sand_free",
+   "fieldtype": "Check",
+   "label": "Key Hole & Bolt Area Sand Free"
+  },
+  {
+   "fieldname": "_cb_compact_19",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "fitment_and_rocking_ok",
+   "fieldtype": "Check",
+   "label": "Fitment & Rocking OK"
+  },
+  {
+   "fieldname": "_sb_compact_6",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "setting_height_mm",
+   "fieldtype": "Float",
+   "label": "Setting Height of Frame & Cover (mm)"
+  },
+  {
+   "fieldname": "_cb_compact_20",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "weight_kg",
+   "fieldtype": "Float",
+   "label": "Weight (KG)"
+  },
+  {
+   "fieldname": "_cb_compact_21",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "old_finish_stock",
+   "fieldtype": "Int",
+   "label": "Old Finish Stock (Z)"
+  },
+  {
+   "fieldname": "_cb_compact_22",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "old_uf_stock",
+   "fieldtype": "Int",
+   "label": "Old U/F Stock (A)"
+  },
+  {
+   "fieldname": "_sb_compact_7",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "casting_recd_uf",
+   "fieldtype": "Int",
+   "label": "Casting Recd U/F (B)"
+  },
+  {
+   "fieldname": "_cb_compact_23",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "total_uf_cast",
+   "fieldtype": "Int",
+   "label": "Total U/F Cast (C=A+B)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "_cb_compact_24",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "finishing_rejection",
+   "fieldtype": "Int",
+   "label": "Finishing Rejection (D)"
+  },
+  {
+   "fieldname": "_cb_compact_25",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "net_good_cast",
+   "fieldtype": "Int",
+   "label": "Net Good Cast (E=C-D)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "_sb_compact_8",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "finish_done_qty",
+   "fieldtype": "Int",
+   "label": "Finish Done (F)"
+  },
+  {
+   "fieldname": "_cb_compact_26",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "unfinished_stock",
+   "fieldtype": "Int",
+   "label": "Unfinished Stock (G=E-F)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "_cb_compact_27",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "despatch_qty",
+   "fieldtype": "Int",
+   "label": "Despatch (H)"
+  },
+  {
+   "fieldname": "_cb_compact_28",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "finish_stock_in_hand",
+   "fieldtype": "Int",
+   "label": "Finish Stock in Hand (I=Z+F-H)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "_sb_compact_9",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "total_stock_fin_uf",
+   "fieldtype": "Int",
+   "label": "Total Stock Fin. & U/F (J=G+I)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "_cb_compact_29",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "setting_remarks",
+   "fieldtype": "Data",
+   "label": "Setting"
+  },
+  {
+   "fieldname": "_cb_compact_30",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "prepared_by",
+   "fieldtype": "Link",
+   "label": "Prepared By",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "_sb_compact_10",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-12-09 08:33:00.000000",
+ "modified_by": "Administrator",
+ "module": "Casting Foundry",
+ "name": "Foundry Final QC",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "amend": 1,
+   "cancel": 1,
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "amend": 1,
+   "cancel": 1,
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Quality Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,20 @@
+{
+ "app": "casting_foundry",
+ "creation": "2026-12-09 08:45:00.000000",
+ "docstatus": 0,
+ "doctype": "Desktop Icon",
+ "hidden": 0,
+ "icon": "tool",
+ "icon_type": "Link",
+ "idx": 1,
+ "label": "Casting Foundry",
+ "link": "/app/edcon-foundry",
+ "link_type": "External",
+ "logo_url": "/assets/casting_foundry/images/foundry-icon.svg",
+ "modified": "2026-12-09 08:45:00.000000",
+ "modified_by": "Administrator",
+ "name": "Casting Foundry",
+ "owner": "Administrator",
+ "roles": [],
+ "standard": 1
+}

@@ -1,0 +1,262 @@
+{
+ "actions": [],
+ "creation": "2026-12-10 07:40:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "customer",
+  "item",
+  "moulder",
+  "grade",
+  "book_weight_kg",
+  "heat_1_no",
+  "heat_1_nos",
+  "heat_1_wt",
+  "heat_2_no",
+  "heat_2_nos",
+  "heat_2_wt",
+  "heat_3_no",
+  "heat_3_nos",
+  "heat_3_wt",
+  "heat_4_no",
+  "heat_4_nos",
+  "heat_4_wt",
+  "heat_5_no",
+  "heat_5_nos",
+  "heat_5_wt",
+  "heat_6_no",
+  "heat_6_nos",
+  "heat_6_wt",
+  "heat_7_no",
+  "heat_7_nos",
+  "heat_7_wt",
+  "ecpl_dxb_pcs",
+  "ecpl_dxb_kgs",
+  "essen_pcs",
+  "essen_kgs",
+  "total_pcs",
+  "total_wt_kg",
+  "uncast_pcs",
+  "uncast_wt_kg",
+  "rejection_pcs",
+  "rejection_wt_kg",
+  "remarks"
+ ],
+ "fields": [
+  {
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Party / Customer",
+   "options": "Customer"
+  },
+  {
+   "fieldname": "item",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Item Description",
+   "options": "Item",
+   "reqd": 1
+  },
+  {
+   "fieldname": "moulder",
+   "fieldtype": "Link",
+   "label": "Moulder",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "grade",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Grade"
+  },
+  {
+   "fieldname": "book_weight_kg",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Book Wt / Std Wt (KG)"
+  },
+  {
+   "fieldname": "heat_1_no",
+   "fieldtype": "Link",
+   "label": "1st Heat No.",
+   "options": "Foundry Heat"
+  },
+  {
+   "fieldname": "heat_1_nos",
+   "fieldtype": "Int",
+   "label": "1st Heat Nos."
+  },
+  {
+   "fieldname": "heat_1_wt",
+   "fieldtype": "Float",
+   "label": "1st Heat Wt"
+  },
+  {
+   "fieldname": "heat_2_no",
+   "fieldtype": "Link",
+   "label": "2nd Heat No.",
+   "options": "Foundry Heat"
+  },
+  {
+   "fieldname": "heat_2_nos",
+   "fieldtype": "Int",
+   "label": "2nd Heat Nos."
+  },
+  {
+   "fieldname": "heat_2_wt",
+   "fieldtype": "Float",
+   "label": "2nd Heat Wt"
+  },
+  {
+   "fieldname": "heat_3_no",
+   "fieldtype": "Link",
+   "label": "3rd Heat No.",
+   "options": "Foundry Heat"
+  },
+  {
+   "fieldname": "heat_3_nos",
+   "fieldtype": "Int",
+   "label": "3rd Heat Nos."
+  },
+  {
+   "fieldname": "heat_3_wt",
+   "fieldtype": "Float",
+   "label": "3rd Heat Wt"
+  },
+  {
+   "fieldname": "heat_4_no",
+   "fieldtype": "Link",
+   "label": "4th Heat No.",
+   "options": "Foundry Heat"
+  },
+  {
+   "fieldname": "heat_4_nos",
+   "fieldtype": "Int",
+   "label": "4th Heat Nos."
+  },
+  {
+   "fieldname": "heat_4_wt",
+   "fieldtype": "Float",
+   "label": "4th Heat Wt"
+  },
+  {
+   "fieldname": "heat_5_no",
+   "fieldtype": "Link",
+   "label": "5th Heat No.",
+   "options": "Foundry Heat"
+  },
+  {
+   "fieldname": "heat_5_nos",
+   "fieldtype": "Int",
+   "label": "5th Heat Nos."
+  },
+  {
+   "fieldname": "heat_5_wt",
+   "fieldtype": "Float",
+   "label": "5th Heat Wt"
+  },
+  {
+   "fieldname": "heat_6_no",
+   "fieldtype": "Link",
+   "label": "6th Heat No.",
+   "options": "Foundry Heat"
+  },
+  {
+   "fieldname": "heat_6_nos",
+   "fieldtype": "Int",
+   "label": "6th Heat Nos."
+  },
+  {
+   "fieldname": "heat_6_wt",
+   "fieldtype": "Float",
+   "label": "6th Heat Wt"
+  },
+  {
+   "fieldname": "heat_7_no",
+   "fieldtype": "Link",
+   "label": "7th Heat No.",
+   "options": "Foundry Heat"
+  },
+  {
+   "fieldname": "heat_7_nos",
+   "fieldtype": "Int",
+   "label": "7th Heat Nos."
+  },
+  {
+   "fieldname": "heat_7_wt",
+   "fieldtype": "Float",
+   "label": "7th Heat Wt"
+  },
+  {
+   "fieldname": "ecpl_dxb_pcs",
+   "fieldtype": "Int",
+   "label": "ECPL/DXB Pcs"
+  },
+  {
+   "fieldname": "ecpl_dxb_kgs",
+   "fieldtype": "Float",
+   "label": "ECPL/DXB Kgs"
+  },
+  {
+   "fieldname": "essen_pcs",
+   "fieldtype": "Int",
+   "label": "ESSEN Pcs"
+  },
+  {
+   "fieldname": "essen_kgs",
+   "fieldtype": "Float",
+   "label": "ESSEN Kgs"
+  },
+  {
+   "fieldname": "total_pcs",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Total Item / Pcs"
+  },
+  {
+   "fieldname": "total_wt_kg",
+   "fieldtype": "Float",
+   "label": "Total Wt (KG)"
+  },
+  {
+   "fieldname": "uncast_pcs",
+   "fieldtype": "Int",
+   "label": "Uncast Pcs"
+  },
+  {
+   "fieldname": "uncast_wt_kg",
+   "fieldtype": "Float",
+   "label": "Uncast Wt (KG)"
+  },
+  {
+   "fieldname": "rejection_pcs",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Rejection Pcs"
+  },
+  {
+   "fieldname": "rejection_wt_kg",
+   "fieldtype": "Float",
+   "label": "Rejection Wt (KG)"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-12-10 07:40:00.000000",
+ "modified_by": "Administrator",
+ "module": "Casting Foundry",
+ "name": "Foundry Daily Production Item",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

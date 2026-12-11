@@ -1,0 +1,203 @@
+{
+ "actions": [],
+ "creation": "2026-12-10 07:40:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 0,
+ "engine": "InnoDB",
+ "field_order": [
+  "naming_series",
+  "_cb_compact_1",
+  "report_type",
+  "_cb_compact_2",
+  "production_date",
+  "_cb_compact_3",
+  "shift",
+  "_sb_compact_1",
+  "heat",
+  "_cb_compact_4",
+  "tapping_temp_c",
+  "_cb_compact_5",
+  "last_temp_c",
+  "_cb_compact_6",
+  "moulder",
+  "_sb_compact_2",
+  "items",
+  "_sb_compact_3",
+  "total_pcs",
+  "_cb_compact_7",
+  "total_kgs",
+  "_cb_compact_8",
+  "return_metal_kg",
+  "_sb_compact_4",
+  "remarks"
+ ],
+ "fields": [
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "Series",
+   "options": "FDPR-.YYYY.-.#####",
+   "default": "FDPR-.YYYY.-.#####",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_cb_compact_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "report_type",
+   "fieldtype": "Select",
+   "label": "Report Type",
+   "options": "Production (FAR)\nCI Production Chart",
+   "default": "Production (FAR)"
+  },
+  {
+   "fieldname": "_cb_compact_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "production_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Date",
+   "default": "Today",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_cb_compact_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "shift",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Shift",
+   "options": "\nDay\nNight\nGeneral"
+  },
+  {
+   "fieldname": "_sb_compact_1",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "heat",
+   "fieldtype": "Link",
+   "label": "Heat No.",
+   "options": "Foundry Heat"
+  },
+  {
+   "fieldname": "_cb_compact_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "tapping_temp_c",
+   "fieldtype": "Float",
+   "label": "Tapping Temp (\u00b0C)"
+  },
+  {
+   "fieldname": "_cb_compact_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "last_temp_c",
+   "fieldtype": "Float",
+   "label": "Last Temp (\u00b0C)"
+  },
+  {
+   "fieldname": "_cb_compact_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "moulder",
+   "fieldtype": "Link",
+   "label": "Moulder",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "_sb_compact_2",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "items",
+   "fieldtype": "Table",
+   "label": "Production Items",
+   "options": "Foundry Daily Production Item",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_sb_compact_3",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "total_pcs",
+   "fieldtype": "Int",
+   "label": "Total Pcs",
+   "read_only": 1
+  },
+  {
+   "fieldname": "_cb_compact_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "total_kgs",
+   "fieldtype": "Float",
+   "label": "Total Kgs",
+   "read_only": 1
+  },
+  {
+   "fieldname": "_cb_compact_8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "return_metal_kg",
+   "fieldtype": "Float",
+   "label": "Return Metal (KG)"
+  },
+  {
+   "fieldname": "_sb_compact_4",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 0,
+ "links": [],
+ "modified": "2026-12-10 07:40:00.000000",
+ "modified_by": "Administrator",
+ "module": "Casting Foundry",
+ "name": "Foundry Daily Production Report",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Manufacturing User",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "autoname": "naming_series:",
+ "naming_rule": "By \"Naming Series\" field"
+}

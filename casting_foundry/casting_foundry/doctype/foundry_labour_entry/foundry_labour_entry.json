@@ -1,0 +1,229 @@
+{
+ "actions": [],
+ "autoname": "naming_series:",
+ "creation": "2026-12-09 08:32:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "naming_series",
+  "_cb_compact_1",
+  "employee",
+  "_cb_compact_2",
+  "operation_entry",
+  "_cb_compact_3",
+  "casting_lot",
+  "_sb_compact_1",
+  "work_order",
+  "_cb_compact_4",
+  "accepted_pcs",
+  "_cb_compact_5",
+  "hours",
+  "_cb_compact_6",
+  "weight_kg",
+  "_sb_compact_2",
+  "rate_basis",
+  "_cb_compact_7",
+  "approved_rate",
+  "_cb_compact_8",
+  "total_amount",
+  "_cb_compact_9",
+  "labour_supervisor",
+  "_sb_compact_3",
+  "paid",
+  "_cb_compact_10",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "default": "FLB-.YYYY.-.#####",
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "Series",
+   "options": "FLB-.YYYY.-.#####",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_cb_compact_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "employee",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Employee / Contractor",
+   "options": "Employee",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_cb_compact_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "operation_entry",
+   "fieldtype": "Link",
+   "label": "Operation Entry",
+   "options": "Foundry Operation Entry"
+  },
+  {
+   "fieldname": "_cb_compact_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "casting_lot",
+   "fieldtype": "Link",
+   "label": "Casting Lot",
+   "options": "Foundry Shakeout Lot"
+  },
+  {
+   "fieldname": "_sb_compact_1",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "work_order",
+   "fieldtype": "Link",
+   "label": "Work Order",
+   "options": "Work Order"
+  },
+  {
+   "fieldname": "_cb_compact_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "accepted_pcs",
+   "fieldtype": "Int",
+   "label": "Accepted PCS"
+  },
+  {
+   "fieldname": "_cb_compact_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "hours",
+   "fieldtype": "Float",
+   "label": "Hours"
+  },
+  {
+   "fieldname": "_cb_compact_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "weight_kg",
+   "fieldtype": "Float",
+   "label": "Weight (KG)"
+  },
+  {
+   "fieldname": "_sb_compact_2",
+   "fieldtype": "Section Break"
+  },
+  {
+   "default": "Piece Rate",
+   "fieldname": "rate_basis",
+   "fieldtype": "Select",
+   "label": "Rate Basis",
+   "options": "Piece Rate\nDaily Wage\nHourly Wage\nWeight-Based Rate\nContractor Rate",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_cb_compact_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "approved_rate",
+   "fieldtype": "Currency",
+   "label": "Approved Rate",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_cb_compact_8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "total_amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Total Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "_cb_compact_9",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "labour_supervisor",
+   "fieldtype": "Link",
+   "label": "Labour Supervisor",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "_sb_compact_3",
+   "fieldtype": "Section Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "paid",
+   "fieldtype": "Check",
+   "label": "Paid",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "_cb_compact_10",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Foundry Labour Entry",
+   "print_hide": 1,
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-12-09 08:32:00.000000",
+ "modified_by": "Administrator",
+ "module": "Casting Foundry",
+ "name": "Foundry Labour Entry",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "amend": 1,
+   "cancel": 1,
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "amend": 1,
+   "cancel": 1,
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "HR User",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,20 @@
+{
+ "creation": "2026-12-09 09:10:00.000000",
+ "docstatus": 0,
+ "doctype": "Number Card",
+ "document_type": "Foundry Final QC",
+ "filters_json": "[[\"Foundry Final QC\",\"ready_for_packing\",\"=\",1],[\"Foundry Final QC\",\"docstatus\",\"=\",1]]",
+ "function": "Count",
+ "idx": 0,
+ "is_public": 1,
+ "is_standard": 1,
+ "label": "Lots Ready for Packing",
+ "modified": "2026-12-09 09:10:00.000000",
+ "modified_by": "Administrator",
+ "module": "Casting Foundry",
+ "name": "Lots Ready for Packing",
+ "owner": "Administrator",
+ "show_percentage_stats": 0,
+ "stats_time_interval": "Daily",
+ "type": "Document Type"
+}

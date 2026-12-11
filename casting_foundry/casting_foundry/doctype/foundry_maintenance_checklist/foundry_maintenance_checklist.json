@@ -1,0 +1,218 @@
+{
+ "actions": [],
+ "creation": "2026-12-10 07:40:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 0,
+ "engine": "InnoDB",
+ "field_order": [
+  "naming_series",
+  "_cb_compact_1",
+  "checklist_type",
+  "_cb_compact_2",
+  "checklist_date",
+  "_cb_compact_3",
+  "department",
+  "_sb_compact_1",
+  "checklist_items",
+  "_sb_compact_2",
+  "impeller_1_shot_blade_4pcs",
+  "_cb_compact_4",
+  "impeller_2_shot_blade_4pcs",
+  "_cb_compact_5",
+  "side_liner",
+  "_cb_compact_6",
+  "narrow_liner",
+  "_sb_compact_3",
+  "round_hopper_bati",
+  "_cb_compact_7",
+  "shot_wheels",
+  "_cb_compact_8",
+  "hours_meter",
+  "_sb_compact_4",
+  "reason",
+  "prepared_by",
+  "_cb_compact_9",
+  "checked_by"
+ ],
+ "fields": [
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "Series",
+   "options": "FMC-.YYYY.-.#####",
+   "default": "FMC-.YYYY.-.#####",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_cb_compact_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "checklist_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Checklist Type",
+   "options": "Production-FM Maintenance\nShot Blasting Spares & Hours",
+   "default": "Production-FM Maintenance",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_cb_compact_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "checklist_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Date",
+   "default": "Today",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_cb_compact_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Dept."
+  },
+  {
+   "fieldname": "_sb_compact_1",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "checklist_items",
+   "fieldtype": "Table",
+   "label": "Checklist Items",
+   "options": "Foundry Maintenance Checklist Item"
+  },
+  {
+   "fieldname": "_sb_compact_2",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "impeller_1_shot_blade_4pcs",
+   "fieldtype": "Data",
+   "label": "Impeller 1 Shot Blade (4 Pcs)"
+  },
+  {
+   "fieldname": "_cb_compact_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "impeller_2_shot_blade_4pcs",
+   "fieldtype": "Data",
+   "label": "Impeller 2 Shot Blade (4 Pcs)"
+  },
+  {
+   "fieldname": "_cb_compact_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "side_liner",
+   "fieldtype": "Data",
+   "label": "Side Liner"
+  },
+  {
+   "fieldname": "_cb_compact_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "narrow_liner",
+   "fieldtype": "Data",
+   "label": "Narrow Liner"
+  },
+  {
+   "fieldname": "_sb_compact_3",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "round_hopper_bati",
+   "fieldtype": "Data",
+   "label": "Round Hopper Bati"
+  },
+  {
+   "fieldname": "_cb_compact_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "shot_wheels",
+   "fieldtype": "Data",
+   "label": "Shot Wheels"
+  },
+  {
+   "fieldname": "_cb_compact_8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "hours_meter",
+   "fieldtype": "Float",
+   "label": "Hours Meter"
+  },
+  {
+   "fieldname": "_sb_compact_4",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "reason",
+   "fieldtype": "Small Text",
+   "label": "Reason"
+  },
+  {
+   "fieldname": "prepared_by",
+   "fieldtype": "Link",
+   "label": "Prepared By",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "_cb_compact_9",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "checked_by",
+   "fieldtype": "Link",
+   "label": "Checked By",
+   "options": "Employee"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 0,
+ "links": [],
+ "modified": "2026-12-10 07:40:00.000000",
+ "modified_by": "Administrator",
+ "module": "Casting Foundry",
+ "name": "Foundry Maintenance Checklist",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Manufacturing User",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "autoname": "naming_series:",
+ "naming_rule": "By \"Naming Series\" field"
+}

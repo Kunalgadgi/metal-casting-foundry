@@ -1,0 +1,22 @@
+{
+ "chart_name": "Moulding Method Breakdown",
+ "chart_type": "Group By",
+ "creation": "2026-12-09 09:15:00.000000",
+ "docstatus": 0,
+ "doctype": "Dashboard Chart",
+ "document_type": "Foundry Moulding",
+ "filters_json": "[]",
+ "group_by_based_on": "moulding_method",
+ "group_by_type": "Count",
+ "idx": 0,
+ "is_public": 1,
+ "is_standard": 1,
+ "modified": "2026-12-09 09:15:00.000000",
+ "modified_by": "Administrator",
+ "module": "Casting Foundry",
+ "name": "Moulding Method Breakdown",
+ "number_of_groups": 4,
+ "owner": "Administrator",
+ "timeseries": 0,
+ "type": "Bar"
+}

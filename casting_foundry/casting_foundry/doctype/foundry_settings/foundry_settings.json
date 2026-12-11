@@ -1,0 +1,234 @@
+{
+ "actions": [],
+ "creation": "2026-12-09 09:10:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "company",
+  "_cb_compact_1",
+  "default_furnace_capacity_kg",
+  "_sb_compact_1",
+  "default_finishing_route",
+  "approved_rm_warehouse",
+  "_cb_compact_2",
+  "rejected_rm_warehouse",
+  "_cb_compact_3",
+  "melting_wip_warehouse",
+  "_cb_compact_4",
+  "casting_wip_warehouse",
+  "_sb_compact_2",
+  "reclaimed_sand_warehouse",
+  "_cb_compact_5",
+  "finished_goods_warehouse",
+  "section_break_rates",
+  "default_piece_rate",
+  "_cb_compact_6",
+  "default_hourly_rate",
+  "_cb_compact_7",
+  "default_weight_rate",
+  "_cb_compact_8",
+  "default_daily_wage",
+  "_sb_compact_3",
+  "default_contractor_rate",
+  "_cb_compact_9",
+  "default_melting_power_rate",
+  "_cb_compact_10",
+  "default_sand_cost_per_kg"
+ ],
+ "fields": [
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_cb_compact_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "1000",
+   "fieldname": "default_furnace_capacity_kg",
+   "fieldtype": "Float",
+   "label": "Default Furnace Batch Capacity (KG)",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_sb_compact_1",
+   "fieldtype": "Section Break"
+  },
+  {
+   "default": "Visual Inspection\nShot Blasting\nGrinding\nWelding / Repair\nHeat Treatment\nPainting",
+   "fieldname": "default_finishing_route",
+   "fieldtype": "Small Text",
+   "label": "Default Finishing Route"
+  },
+  {
+   "fieldname": "approved_rm_warehouse",
+   "fieldtype": "Link",
+   "label": "Approved RM Store",
+   "options": "Warehouse",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_cb_compact_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "rejected_rm_warehouse",
+   "fieldtype": "Link",
+   "label": "Rejected RM Store",
+   "options": "Warehouse",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_cb_compact_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "melting_wip_warehouse",
+   "fieldtype": "Link",
+   "label": "Melting WIP Warehouse",
+   "options": "Warehouse",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_cb_compact_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "casting_wip_warehouse",
+   "fieldtype": "Link",
+   "label": "Casting WIP Warehouse",
+   "options": "Warehouse",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_sb_compact_2",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "reclaimed_sand_warehouse",
+   "fieldtype": "Link",
+   "label": "Reclaimed Sand Warehouse",
+   "options": "Warehouse",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_cb_compact_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "finished_goods_warehouse",
+   "fieldtype": "Link",
+   "label": "Finished Goods Store",
+   "options": "Warehouse",
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_break_rates",
+   "fieldtype": "Section Break",
+   "label": "Standard Foundry & Labour Rates"
+  },
+  {
+   "default": "25",
+   "fieldname": "default_piece_rate",
+   "fieldtype": "Currency",
+   "label": "Default Piece Rate (Per PCS)",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_cb_compact_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "120",
+   "fieldname": "default_hourly_rate",
+   "fieldtype": "Currency",
+   "label": "Default Hourly Rate (Per Hr)",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_cb_compact_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "4.5",
+   "fieldname": "default_weight_rate",
+   "fieldtype": "Currency",
+   "label": "Default Weight-Based Rate (Per KG)",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_cb_compact_8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "650",
+   "fieldname": "default_daily_wage",
+   "fieldtype": "Currency",
+   "label": "Default Daily Wage",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_sb_compact_3",
+   "fieldtype": "Section Break"
+  },
+  {
+   "default": "30",
+   "fieldname": "default_contractor_rate",
+   "fieldtype": "Currency",
+   "label": "Default Contractor Rate (Per PCS)",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_cb_compact_9",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "8.5",
+   "fieldname": "default_melting_power_rate",
+   "fieldtype": "Currency",
+   "label": "Melting Power Rate (Per kWh)",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_cb_compact_10",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "2.2",
+   "fieldname": "default_sand_cost_per_kg",
+   "fieldtype": "Currency",
+   "label": "Sand Mix Cost (Per KG)",
+   "reqd": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-12-09 10:55:00.000000",
+ "modified_by": "Administrator",
+ "module": "Casting Foundry",
+ "name": "Foundry Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "Manufacturing User"
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

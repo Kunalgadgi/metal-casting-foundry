@@ -1,0 +1,470 @@
+{
+ "actions": [],
+ "autoname": "naming_series:",
+ "creation": "2026-12-09 08:28:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "naming_series",
+  "_cb_compact_1",
+  "sand_type",
+  "_cb_compact_2",
+  "mixing_type",
+  "_cb_compact_3",
+  "mixer_machine",
+  "_sb_compact_1",
+  "operator",
+  "_cb_compact_4",
+  "batch_date",
+  "_cb_compact_5",
+  "shift",
+  "section_break_mix",
+  "new_sand_kg",
+  "_cb_compact_6",
+  "reclaimed_sand_kg",
+  "_cb_compact_7",
+  "silica_sand_kg",
+  "_cb_compact_8",
+  "additives_kg",
+  "_sb_compact_2",
+  "water_kg",
+  "_cb_compact_9",
+  "total_prepared_sand_kg",
+  "section_break_qc",
+  "moisture_pct",
+  "_cb_compact_10",
+  "gcs",
+  "_cb_compact_11",
+  "permeability",
+  "_cb_compact_12",
+  "qc_employee",
+  "_sb_compact_3",
+  "qc_status",
+  "_cb_compact_13",
+  "amended_from",
+  "mixture_details_section",
+  "batch_time",
+  "_cb_compact_14",
+  "item",
+  "_cb_compact_15",
+  "bentonite_kg",
+  "_cb_compact_16",
+  "coal_dust_kg",
+  "_sb_compact_4",
+  "dry_mixing_time_sec",
+  "_cb_compact_17",
+  "wet_mixing_time_sec",
+  "_cb_compact_18",
+  "water_addition_sec",
+  "_cb_compact_19",
+  "sample_sand_gm",
+  "_sb_compact_5",
+  "compactability_pct",
+  "_cb_compact_20",
+  "loi_pct",
+  "_cb_compact_21",
+  "vm_pct",
+  "_cb_compact_22",
+  "active_clay_pct",
+  "_sb_compact_6",
+  "total_clay_pct",
+  "_cb_compact_23",
+  "mould_hardness_frame",
+  "_cb_compact_24",
+  "mould_hardness_cover",
+  "_sb_compact_7",
+  "remarks"
+ ],
+ "fields": [
+  {
+   "default": "SB-.YYYY.-.#####",
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "Series",
+   "options": "SB-.YYYY.-.#####",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_cb_compact_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Green Sand",
+   "fieldname": "sand_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Sand Type",
+   "options": "Green Sand\nResin Sand\nCO2 Sand\nNo-Bake Sand",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_cb_compact_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Machine",
+   "fieldname": "mixing_type",
+   "fieldtype": "Select",
+   "label": "Mixing Type",
+   "options": "Machine\nManual"
+  },
+  {
+   "fieldname": "_cb_compact_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "mixer_machine",
+   "fieldtype": "Data",
+   "label": "Mixer Machine"
+  },
+  {
+   "fieldname": "_sb_compact_1",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "operator",
+   "fieldtype": "Link",
+   "label": "Operator",
+   "options": "Employee",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_cb_compact_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Today",
+   "fieldname": "batch_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_cb_compact_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "shift",
+   "fieldtype": "Select",
+   "label": "Shift",
+   "options": "Day\nNight\nGeneral"
+  },
+  {
+   "fieldname": "section_break_mix",
+   "fieldtype": "Section Break",
+   "label": "Sand Mix Composition (KG)"
+  },
+  {
+   "default": "0",
+   "fieldname": "new_sand_kg",
+   "fieldtype": "Float",
+   "label": "New Sand (KG)"
+  },
+  {
+   "fieldname": "_cb_compact_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "reclaimed_sand_kg",
+   "fieldtype": "Float",
+   "label": "Old / Reclaimed Sand (KG)"
+  },
+  {
+   "fieldname": "_cb_compact_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "silica_sand_kg",
+   "fieldtype": "Float",
+   "label": "Silica Sand (KG)"
+  },
+  {
+   "fieldname": "_cb_compact_8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "additives_kg",
+   "fieldtype": "Float",
+   "label": "Chemicals / Additives (KG)"
+  },
+  {
+   "fieldname": "_sb_compact_2",
+   "fieldtype": "Section Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "water_kg",
+   "fieldtype": "Float",
+   "label": "Water (KG)"
+  },
+  {
+   "fieldname": "_cb_compact_9",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "total_prepared_sand_kg",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Total Prepared Sand (KG)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_qc",
+   "fieldtype": "Section Break",
+   "label": "Sand Quality Control"
+  },
+  {
+   "fieldname": "moisture_pct",
+   "fieldtype": "Float",
+   "label": "Moisture %"
+  },
+  {
+   "fieldname": "_cb_compact_10",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "gcs",
+   "fieldtype": "Float",
+   "label": "GCS"
+  },
+  {
+   "fieldname": "_cb_compact_11",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "permeability",
+   "fieldtype": "Float",
+   "label": "Permeability"
+  },
+  {
+   "fieldname": "_cb_compact_12",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "qc_employee",
+   "fieldtype": "Link",
+   "label": "QC Employee",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "_sb_compact_3",
+   "fieldtype": "Section Break"
+  },
+  {
+   "default": "Pending",
+   "fieldname": "qc_status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "QC Approval Status",
+   "options": "Pending\nApproved\nRejected"
+  },
+  {
+   "fieldname": "_cb_compact_13",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Foundry Sand Batch",
+   "print_hide": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "mixture_details_section",
+   "fieldtype": "Section Break",
+   "label": "Mixture & Sand Lab Parameters",
+   "collapsible": 1
+  },
+  {
+   "fieldname": "batch_time",
+   "fieldtype": "Time",
+   "label": "Batch Time"
+  },
+  {
+   "fieldname": "_cb_compact_14",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "item",
+   "fieldtype": "Link",
+   "label": "Item",
+   "options": "Item"
+  },
+  {
+   "fieldname": "_cb_compact_15",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "bentonite_kg",
+   "fieldtype": "Float",
+   "label": "Bentonite (KG)"
+  },
+  {
+   "fieldname": "_cb_compact_16",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "coal_dust_kg",
+   "fieldtype": "Float",
+   "label": "Coal Dust (KG)"
+  },
+  {
+   "fieldname": "_sb_compact_4",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "dry_mixing_time_sec",
+   "fieldtype": "Float",
+   "label": "Dry Mixing Time (Secs)"
+  },
+  {
+   "fieldname": "_cb_compact_17",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "wet_mixing_time_sec",
+   "fieldtype": "Float",
+   "label": "Wet Mixing Time (Secs)"
+  },
+  {
+   "fieldname": "_cb_compact_18",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "water_addition_sec",
+   "fieldtype": "Float",
+   "label": "Water Addition (Secs)"
+  },
+  {
+   "fieldname": "_cb_compact_19",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "sample_sand_gm",
+   "fieldtype": "Float",
+   "label": "Sample Sand (gm)"
+  },
+  {
+   "fieldname": "_sb_compact_5",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "compactability_pct",
+   "fieldtype": "Float",
+   "label": "Compactability %"
+  },
+  {
+   "fieldname": "_cb_compact_20",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "loi_pct",
+   "fieldtype": "Float",
+   "label": "L.O.I %"
+  },
+  {
+   "fieldname": "_cb_compact_21",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "vm_pct",
+   "fieldtype": "Float",
+   "label": "V.M %"
+  },
+  {
+   "fieldname": "_cb_compact_22",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "active_clay_pct",
+   "fieldtype": "Float",
+   "label": "Active Clay %"
+  },
+  {
+   "fieldname": "_sb_compact_6",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "total_clay_pct",
+   "fieldtype": "Float",
+   "label": "Total Clay %"
+  },
+  {
+   "fieldname": "_cb_compact_23",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "mould_hardness_frame",
+   "fieldtype": "Float",
+   "label": "Mould Hardness (Frame)"
+  },
+  {
+   "fieldname": "_cb_compact_24",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "mould_hardness_cover",
+   "fieldtype": "Float",
+   "label": "Mould Hardness (Cover)"
+  },
+  {
+   "fieldname": "_sb_compact_7",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-12-09 08:28:00.000000",
+ "modified_by": "Administrator",
+ "module": "Casting Foundry",
+ "name": "Foundry Sand Batch",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "amend": 1,
+   "cancel": 1,
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "amend": 1,
+   "cancel": 1,
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Manufacturing User",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

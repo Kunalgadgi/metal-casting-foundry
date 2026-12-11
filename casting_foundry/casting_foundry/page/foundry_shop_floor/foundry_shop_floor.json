@@ -1,0 +1,25 @@
+{
+ "content": null,
+ "creation": "2026-12-09 11:00:00.000000",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2026-12-09 11:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Casting Foundry",
+ "name": "foundry-shop-floor",
+ "owner": "Administrator",
+ "page_name": "foundry-shop-floor",
+ "roles": [
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "Manufacturing User"
+  }
+ ],
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Shop Floor Process Wizard"
+}

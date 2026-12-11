@@ -1,0 +1,181 @@
+{
+ "actions": [],
+ "creation": "2026-12-10 07:40:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 0,
+ "engine": "InnoDB",
+ "field_order": [
+  "naming_series",
+  "_cb_compact_1",
+  "meter_type",
+  "_cb_compact_2",
+  "reading_date",
+  "_cb_compact_3",
+  "reading_time",
+  "_sb_compact_1",
+  "previous_kwh",
+  "_cb_compact_4",
+  "kwh_reading",
+  "_cb_compact_5",
+  "consumed_kwh",
+  "_cb_compact_6",
+  "heats_400kg",
+  "_sb_compact_2",
+  "heats_1000kg",
+  "_cb_compact_7",
+  "avg_per_mt",
+  "_sb_compact_3",
+  "remarks"
+ ],
+ "fields": [
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "Series",
+   "options": "FMR-.YYYY.-.#####",
+   "default": "FMR-.YYYY.-.#####",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_cb_compact_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "meter_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Meter Type",
+   "options": "Main VCB Incoming\nFurnace VCB",
+   "default": "Main VCB Incoming",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_cb_compact_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "reading_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Date",
+   "default": "Today",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_cb_compact_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "reading_time",
+   "fieldtype": "Time",
+   "in_list_view": 1,
+   "label": "Time"
+  },
+  {
+   "fieldname": "_sb_compact_1",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "previous_kwh",
+   "fieldtype": "Float",
+   "label": "Previous KWH / Reading"
+  },
+  {
+   "fieldname": "_cb_compact_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "kwh_reading",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "KWH / Reading (*10 for Furnace)",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_cb_compact_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "consumed_kwh",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Consumed",
+   "read_only": 1
+  },
+  {
+   "fieldname": "_cb_compact_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "heats_400kg",
+   "fieldtype": "Int",
+   "label": "Heats (400 KGS)"
+  },
+  {
+   "fieldname": "_sb_compact_2",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "heats_1000kg",
+   "fieldtype": "Int",
+   "label": "Heats (1000 KGS)"
+  },
+  {
+   "fieldname": "_cb_compact_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "avg_per_mt",
+   "fieldtype": "Float",
+   "label": "AVG/MT",
+   "read_only": 1
+  },
+  {
+   "fieldname": "_sb_compact_3",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 0,
+ "links": [],
+ "modified": "2026-12-10 07:40:00.000000",
+ "modified_by": "Administrator",
+ "module": "Casting Foundry",
+ "name": "Foundry Meter Reading",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Manufacturing User",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "autoname": "naming_series:",
+ "naming_rule": "By \"Naming Series\" field"
+}

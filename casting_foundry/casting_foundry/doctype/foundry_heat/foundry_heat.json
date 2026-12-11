@@ -1,0 +1,611 @@
+{
+ "actions": [],
+ "autoname": "naming_series:",
+ "creation": "2026-12-09 08:30:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "naming_series",
+  "_cb_compact_1",
+  "heat_date",
+  "_cb_compact_2",
+  "furnace",
+  "_cb_compact_3",
+  "shift",
+  "_sb_compact_1",
+  "operator",
+  "_cb_compact_4",
+  "metal_grade",
+  "_cb_compact_5",
+  "planned_charge_kg",
+  "_cb_compact_6",
+  "actual_charge_kg",
+  "_sb_compact_2",
+  "status",
+  "section_break_charge",
+  "charge_items",
+  "_sb_compact_3",
+  "section_break_melting",
+  "metal_temperature_c",
+  "_cb_compact_7",
+  "holding_time_min",
+  "_cb_compact_8",
+  "power_kwh",
+  "_cb_compact_9",
+  "coke_fuel_kg",
+  "_sb_compact_4",
+  "actual_molten_metal_kg",
+  "_cb_compact_10",
+  "return_metal_kg",
+  "_cb_compact_11",
+  "residual_metal_kg",
+  "_cb_compact_12",
+  "slag_spill_loss_kg",
+  "_sb_compact_5",
+  "metal_yield_pct",
+  "_cb_compact_13",
+  "consumption_stock_entry",
+  "_cb_compact_14",
+  "amended_from",
+  "excel_details_section",
+  "furnace_type",
+  "_cb_compact_15",
+  "monthly_heat_no",
+  "_cb_compact_16",
+  "lining_heat_no",
+  "_cb_compact_17",
+  "start_time",
+  "_sb_compact_6",
+  "tapping_time",
+  "_cb_compact_18",
+  "last_tapping_temp_c",
+  "_cb_compact_19",
+  "pouring_temp_c",
+  "_cb_compact_20",
+  "last_pouring_temp_c",
+  "_sb_compact_7",
+  "pouring_time",
+  "_cb_compact_21",
+  "ce_pct",
+  "_cb_compact_22",
+  "carbon_pct",
+  "_cb_compact_23",
+  "silicon_pct",
+  "_sb_compact_8",
+  "checked_by",
+  "cupola_section",
+  "fire_on_time",
+  "_cb_compact_24",
+  "first_blow_time",
+  "_cb_compact_25",
+  "final_blow_time",
+  "_cb_compact_26",
+  "first_metal_out_time",
+  "_sb_compact_9",
+  "furnace_drop_time",
+  "_cb_compact_27",
+  "hard_coke_new_kg",
+  "_cb_compact_28",
+  "hard_coke_burnt_kg",
+  "_cb_compact_29",
+  "limestone_kg",
+  "_sb_compact_10",
+  "total_pcs",
+  "_cb_compact_30",
+  "total_weight_kg",
+  "_cb_compact_31",
+  "uncast_pcs",
+  "_cb_compact_32",
+  "uncast_weight_kg",
+  "_sb_compact_11",
+  "remarks"
+ ],
+ "fields": [
+  {
+   "default": "HEAT-.YYYY.-.#####",
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "Heat Number",
+   "options": "HEAT-.YYYY.-.#####",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_cb_compact_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Today",
+   "fieldname": "heat_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_cb_compact_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "furnace",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Furnace",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_cb_compact_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "shift",
+   "fieldtype": "Select",
+   "label": "Shift",
+   "options": "Day\nNight\nGeneral"
+  },
+  {
+   "fieldname": "_sb_compact_1",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "operator",
+   "fieldtype": "Link",
+   "label": "Melting Operator",
+   "options": "Employee",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_cb_compact_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "metal_grade",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Metal Grade",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_cb_compact_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "planned_charge_kg",
+   "fieldtype": "Float",
+   "label": "Planned Charge (KG)"
+  },
+  {
+   "fieldname": "_cb_compact_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "actual_charge_kg",
+   "fieldtype": "Float",
+   "label": "Actual Charge (KG)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "_sb_compact_2",
+   "fieldtype": "Section Break"
+  },
+  {
+   "default": "Open",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Status",
+   "options": "Open\nMelting\nQC Pending\nApproved\nPouring\nClosed"
+  },
+  {
+   "fieldname": "section_break_charge",
+   "fieldtype": "Section Break",
+   "label": "Charge Allocation"
+  },
+  {
+   "fieldname": "charge_items",
+   "fieldtype": "Table",
+   "label": "Charge Items",
+   "options": "Foundry Charge Allocation",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_sb_compact_3",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "section_break_melting",
+   "fieldtype": "Section Break",
+   "label": "Melting & Yield"
+  },
+  {
+   "fieldname": "metal_temperature_c",
+   "fieldtype": "Float",
+   "label": "Metal Temperature (\u00b0C)"
+  },
+  {
+   "fieldname": "_cb_compact_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "holding_time_min",
+   "fieldtype": "Float",
+   "label": "Holding Time (Min)"
+  },
+  {
+   "fieldname": "_cb_compact_8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "power_kwh",
+   "fieldtype": "Float",
+   "label": "Power Consumption (kWh)"
+  },
+  {
+   "fieldname": "_cb_compact_9",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "coke_fuel_kg",
+   "fieldtype": "Float",
+   "label": "Coke / Fuel (KG)"
+  },
+  {
+   "fieldname": "_sb_compact_4",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "actual_molten_metal_kg",
+   "fieldtype": "Float",
+   "label": "Actual Molten Metal (KG)"
+  },
+  {
+   "fieldname": "_cb_compact_10",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "return_metal_kg",
+   "fieldtype": "Float",
+   "label": "Return Metal (KG)"
+  },
+  {
+   "fieldname": "_cb_compact_11",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "residual_metal_kg",
+   "fieldtype": "Float",
+   "label": "Residual Metal (KG)"
+  },
+  {
+   "fieldname": "_cb_compact_12",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "slag_spill_loss_kg",
+   "fieldtype": "Float",
+   "label": "Slag / Spill Loss (KG)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "_sb_compact_5",
+   "fieldtype": "Section Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "metal_yield_pct",
+   "fieldtype": "Percent",
+   "label": "Metal Yield %",
+   "read_only": 1
+  },
+  {
+   "fieldname": "_cb_compact_13",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "consumption_stock_entry",
+   "fieldtype": "Link",
+   "label": "Consumption Stock Entry",
+   "no_copy": 1,
+   "options": "Stock Entry",
+   "read_only": 1
+  },
+  {
+   "fieldname": "_cb_compact_14",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Foundry Heat",
+   "print_hide": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "excel_details_section",
+   "fieldtype": "Section Break",
+   "label": "Furnace & Charging Details",
+   "collapsible": 1
+  },
+  {
+   "fieldname": "furnace_type",
+   "fieldtype": "Select",
+   "label": "Furnace Type",
+   "options": "\nInduction Furnace\nCupola Furnace"
+  },
+  {
+   "fieldname": "_cb_compact_15",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "monthly_heat_no",
+   "fieldtype": "Data",
+   "label": "Monthly Heat No."
+  },
+  {
+   "fieldname": "_cb_compact_16",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "lining_heat_no",
+   "fieldtype": "Data",
+   "label": "Lining Heat No."
+  },
+  {
+   "fieldname": "_cb_compact_17",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "start_time",
+   "fieldtype": "Time",
+   "label": "Start Time"
+  },
+  {
+   "fieldname": "_sb_compact_6",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "tapping_time",
+   "fieldtype": "Time",
+   "label": "Tapping Time"
+  },
+  {
+   "fieldname": "_cb_compact_18",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "last_tapping_temp_c",
+   "fieldtype": "Float",
+   "label": "Last Tapping Temp (\u00b0C)"
+  },
+  {
+   "fieldname": "_cb_compact_19",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "pouring_temp_c",
+   "fieldtype": "Float",
+   "label": "Pouring Temp (\u00b0C)"
+  },
+  {
+   "fieldname": "_cb_compact_20",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "last_pouring_temp_c",
+   "fieldtype": "Float",
+   "label": "Last Pouring Temp (\u00b0C)"
+  },
+  {
+   "fieldname": "_sb_compact_7",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "pouring_time",
+   "fieldtype": "Time",
+   "label": "Pouring Time"
+  },
+  {
+   "fieldname": "_cb_compact_21",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "ce_pct",
+   "fieldtype": "Float",
+   "label": "CE %"
+  },
+  {
+   "fieldname": "_cb_compact_22",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "carbon_pct",
+   "fieldtype": "Float",
+   "label": "C %"
+  },
+  {
+   "fieldname": "_cb_compact_23",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "silicon_pct",
+   "fieldtype": "Float",
+   "label": "Si %"
+  },
+  {
+   "fieldname": "_sb_compact_8",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "checked_by",
+   "fieldtype": "Link",
+   "label": "Checked By",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "cupola_section",
+   "fieldtype": "Section Break",
+   "label": "Cupola & Production Summary",
+   "collapsible": 1
+  },
+  {
+   "fieldname": "fire_on_time",
+   "fieldtype": "Time",
+   "label": "Fire On Time"
+  },
+  {
+   "fieldname": "_cb_compact_24",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "first_blow_time",
+   "fieldtype": "Time",
+   "label": "First Blow Time"
+  },
+  {
+   "fieldname": "_cb_compact_25",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "final_blow_time",
+   "fieldtype": "Time",
+   "label": "Final Blow Time"
+  },
+  {
+   "fieldname": "_cb_compact_26",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "first_metal_out_time",
+   "fieldtype": "Time",
+   "label": "First Metal Out Time"
+  },
+  {
+   "fieldname": "_sb_compact_9",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "furnace_drop_time",
+   "fieldtype": "Time",
+   "label": "Furnace Drop Time"
+  },
+  {
+   "fieldname": "_cb_compact_27",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "hard_coke_new_kg",
+   "fieldtype": "Float",
+   "label": "Hard Coke New (KG)"
+  },
+  {
+   "fieldname": "_cb_compact_28",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "hard_coke_burnt_kg",
+   "fieldtype": "Float",
+   "label": "Hard Coke Burnt (KG)"
+  },
+  {
+   "fieldname": "_cb_compact_29",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "limestone_kg",
+   "fieldtype": "Float",
+   "label": "Lime Stone (KG)"
+  },
+  {
+   "fieldname": "_sb_compact_10",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "total_pcs",
+   "fieldtype": "Int",
+   "label": "Total Pcs"
+  },
+  {
+   "fieldname": "_cb_compact_30",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "total_weight_kg",
+   "fieldtype": "Float",
+   "label": "Total Weight (KG)"
+  },
+  {
+   "fieldname": "_cb_compact_31",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "uncast_pcs",
+   "fieldtype": "Int",
+   "label": "Uncast Pcs"
+  },
+  {
+   "fieldname": "_cb_compact_32",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "uncast_weight_kg",
+   "fieldtype": "Float",
+   "label": "Uncast Weight (KG)"
+  },
+  {
+   "fieldname": "_sb_compact_11",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-12-09 08:30:00.000000",
+ "modified_by": "Administrator",
+ "module": "Casting Foundry",
+ "name": "Foundry Heat",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "amend": 1,
+   "cancel": 1,
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "amend": 1,
+   "cancel": 1,
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Manufacturing User",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

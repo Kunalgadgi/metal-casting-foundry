@@ -1,0 +1,490 @@
+{
+ "actions": [],
+ "autoname": "naming_series:",
+ "creation": "2026-12-09 08:31:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "naming_series",
+  "_cb_compact_1",
+  "work_order",
+  "_cb_compact_2",
+  "sales_order",
+  "_cb_compact_3",
+  "pattern",
+  "_sb_compact_1",
+  "marking",
+  "_cb_compact_4",
+  "sand_batch",
+  "_cb_compact_5",
+  "moulding_method",
+  "_cb_compact_6",
+  "machine_id",
+  "_sb_compact_2",
+  "operator",
+  "_cb_compact_7",
+  "mould_quantity",
+  "section_break_qc",
+  "moulds_inspected",
+  "_cb_compact_8",
+  "sand_moisture_pct",
+  "_cb_compact_9",
+  "mould_hardness",
+  "_cb_compact_10",
+  "qc_inspector",
+  "_sb_compact_3",
+  "qc_status",
+  "_cb_compact_11",
+  "amended_from",
+  "moulding_checklist_section",
+  "moulding_date",
+  "_cb_compact_12",
+  "shift",
+  "_cb_compact_13",
+  "contractor",
+  "_cb_compact_14",
+  "item",
+  "_sb_compact_4",
+  "marking_india",
+  "_cb_compact_15",
+  "marking_kiswok",
+  "_cb_compact_16",
+  "marking_en_124_2",
+  "_cb_compact_17",
+  "marking_size",
+  "_sb_compact_5",
+  "metal_grade",
+  "_cb_compact_18",
+  "load_class",
+  "_cb_compact_19",
+  "badges_as_per_drawing",
+  "_cb_compact_20",
+  "heat_no_date_code",
+  "_sb_compact_6",
+  "pattern_condition",
+  "_cb_compact_21",
+  "pattern_checker",
+  "_cb_compact_22",
+  "in_gates_ok",
+  "_cb_compact_23",
+  "core_print_ok",
+  "_sb_compact_7",
+  "key_hole_ok",
+  "_cb_compact_24",
+  "core_box_ok",
+  "_cb_compact_25",
+  "approved_by",
+  "_sb_compact_8",
+  "remarks",
+  "moulding_checklist_items"
+ ],
+ "fields": [
+  {
+   "default": "MLD-.YYYY.-.#####",
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "Mould Number",
+   "options": "MLD-.YYYY.-.#####",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_cb_compact_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "work_order",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Work Order",
+   "options": "Work Order"
+  },
+  {
+   "fieldname": "_cb_compact_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "sales_order",
+   "fieldtype": "Link",
+   "label": "Sales Order",
+   "options": "Sales Order"
+  },
+  {
+   "fieldname": "_cb_compact_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "pattern",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Pattern",
+   "options": "Foundry Pattern",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_sb_compact_1",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "marking",
+   "fieldtype": "Data",
+   "label": "Marking"
+  },
+  {
+   "fieldname": "_cb_compact_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "sand_batch",
+   "fieldtype": "Link",
+   "label": "Sand Batch",
+   "options": "Foundry Sand Batch",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_cb_compact_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Machine Moulding",
+   "fieldname": "moulding_method",
+   "fieldtype": "Select",
+   "label": "Moulding Method",
+   "options": "Machine Moulding\nManual Moulding",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_cb_compact_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "machine_id",
+   "fieldtype": "Data",
+   "label": "Machine ID"
+  },
+  {
+   "fieldname": "_sb_compact_2",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "operator",
+   "fieldtype": "Link",
+   "label": "Moulding Operator",
+   "options": "Employee",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_cb_compact_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "mould_quantity",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Mould Quantity",
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_break_qc",
+   "fieldtype": "Section Break",
+   "label": "Mould Inspection"
+  },
+  {
+   "fieldname": "moulds_inspected",
+   "fieldtype": "Int",
+   "label": "Moulds Inspected"
+  },
+  {
+   "fieldname": "_cb_compact_8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "sand_moisture_pct",
+   "fieldtype": "Float",
+   "label": "Sand Moisture %"
+  },
+  {
+   "fieldname": "_cb_compact_9",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "mould_hardness",
+   "fieldtype": "Float",
+   "label": "Mould Hardness"
+  },
+  {
+   "fieldname": "_cb_compact_10",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "qc_inspector",
+   "fieldtype": "Link",
+   "label": "QC Inspector",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "_sb_compact_3",
+   "fieldtype": "Section Break"
+  },
+  {
+   "default": "Pending",
+   "fieldname": "qc_status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "QC Status",
+   "options": "Pending\nApproved\nRejected"
+  },
+  {
+   "fieldname": "_cb_compact_11",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Foundry Moulding",
+   "print_hide": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "moulding_checklist_section",
+   "fieldtype": "Section Break",
+   "label": "Production & Hand Moulding Checklist",
+   "collapsible": 1
+  },
+  {
+   "fieldname": "moulding_date",
+   "fieldtype": "Date",
+   "label": "Date",
+   "default": "Today"
+  },
+  {
+   "fieldname": "_cb_compact_12",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "shift",
+   "fieldtype": "Select",
+   "label": "Shift",
+   "options": "\nDay\nNight\nGeneral"
+  },
+  {
+   "fieldname": "_cb_compact_13",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "contractor",
+   "fieldtype": "Link",
+   "label": "Contractor",
+   "options": "Supplier"
+  },
+  {
+   "fieldname": "_cb_compact_14",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "item",
+   "fieldtype": "Link",
+   "label": "Item Name",
+   "options": "Item"
+  },
+  {
+   "fieldname": "_sb_compact_4",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "marking_india",
+   "fieldtype": "Check",
+   "label": "Marking: INDIA"
+  },
+  {
+   "fieldname": "_cb_compact_15",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "marking_kiswok",
+   "fieldtype": "Check",
+   "label": "Marking: KISWOK"
+  },
+  {
+   "fieldname": "_cb_compact_16",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "marking_en_124_2",
+   "fieldtype": "Check",
+   "label": "Marking: EN 124-2"
+  },
+  {
+   "fieldname": "_cb_compact_17",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "marking_size",
+   "fieldtype": "Data",
+   "label": "Marking: Size"
+  },
+  {
+   "fieldname": "_sb_compact_5",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "metal_grade",
+   "fieldtype": "Select",
+   "label": "Metal Grade",
+   "options": "\nCI\nDI"
+  },
+  {
+   "fieldname": "_cb_compact_18",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "load_class",
+   "fieldtype": "Select",
+   "label": "Load Class",
+   "options": "\nD 400\nC 250\nB 125"
+  },
+  {
+   "fieldname": "_cb_compact_19",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "badges_as_per_drawing",
+   "fieldtype": "Check",
+   "label": "Badges as per Drawing"
+  },
+  {
+   "fieldname": "_cb_compact_20",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "heat_no_date_code",
+   "fieldtype": "Data",
+   "label": "Heat No. & Date Code"
+  },
+  {
+   "fieldname": "_sb_compact_6",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "pattern_condition",
+   "fieldtype": "Select",
+   "label": "Pattern Condition",
+   "options": "\nGood\nNeeds Repair\nDamaged"
+  },
+  {
+   "fieldname": "_cb_compact_21",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "pattern_checker",
+   "fieldtype": "Link",
+   "label": "Pattern Checker",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "_cb_compact_22",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "in_gates_ok",
+   "fieldtype": "Check",
+   "label": "In Gates OK"
+  },
+  {
+   "fieldname": "_cb_compact_23",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "core_print_ok",
+   "fieldtype": "Check",
+   "label": "Core Print OK"
+  },
+  {
+   "fieldname": "_sb_compact_7",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "key_hole_ok",
+   "fieldtype": "Check",
+   "label": "Key Hole OK"
+  },
+  {
+   "fieldname": "_cb_compact_24",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "core_box_ok",
+   "fieldtype": "Check",
+   "label": "Core Box OK"
+  },
+  {
+   "fieldname": "_cb_compact_25",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "approved_by",
+   "fieldtype": "Link",
+   "label": "Approved By",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "_sb_compact_8",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  },
+  {
+   "fieldname": "moulding_checklist_items",
+   "fieldtype": "Table",
+   "label": "Moulding Machine Checklist",
+   "options": "Foundry Moulding Checklist Item"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-12-09 08:31:00.000000",
+ "modified_by": "Administrator",
+ "module": "Casting Foundry",
+ "name": "Foundry Moulding",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "amend": 1,
+   "cancel": 1,
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "amend": 1,
+   "cancel": 1,
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Manufacturing User",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

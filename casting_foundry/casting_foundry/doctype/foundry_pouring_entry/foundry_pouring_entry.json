@@ -1,0 +1,381 @@
+{
+ "actions": [],
+ "autoname": "naming_series:",
+ "creation": "2026-12-09 08:31:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "naming_series",
+  "_cb_compact_1",
+  "heat",
+  "_cb_compact_2",
+  "work_order",
+  "_cb_compact_3",
+  "mould",
+  "_sb_compact_1",
+  "pattern",
+  "_cb_compact_4",
+  "moulding_method",
+  "_cb_compact_5",
+  "moulds_poured",
+  "_cb_compact_6",
+  "pour_weight_kg",
+  "_sb_compact_2",
+  "pour_temperature_c",
+  "_cb_compact_7",
+  "poured_pieces",
+  "section_break_qc",
+  "last_pour_of_heat",
+  "_cb_compact_8",
+  "qc_inspector",
+  "_cb_compact_9",
+  "pouring_qc_result",
+  "_cb_compact_10",
+  "amended_from",
+  "pouring_velocity_section",
+  "pouring_date",
+  "_cb_compact_11",
+  "item",
+  "_cb_compact_12",
+  "pouring_time",
+  "_cb_compact_13",
+  "pouring_duration_sec",
+  "_sb_compact_3",
+  "book_weight_kg",
+  "_cb_compact_14",
+  "good_casting_weight_kg",
+  "_cb_compact_15",
+  "pouring_dabu",
+  "_cb_compact_16",
+  "pouring_type",
+  "_sb_compact_4",
+  "molten_metal_kg",
+  "_cb_compact_17",
+  "inoculation_required_kg",
+  "_cb_compact_18",
+  "ladle_capacity_kg",
+  "_cb_compact_19",
+  "ladle_marking",
+  "_sb_compact_5",
+  "remarks"
+ ],
+ "fields": [
+  {
+   "default": "POUR-.YYYY.-.#####",
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "Series",
+   "options": "POUR-.YYYY.-.#####",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_cb_compact_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "heat",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Heat",
+   "options": "Foundry Heat",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_cb_compact_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "work_order",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Work Order",
+   "options": "Work Order"
+  },
+  {
+   "fieldname": "_cb_compact_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "mould",
+   "fieldtype": "Link",
+   "label": "Mould",
+   "options": "Foundry Moulding",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_sb_compact_1",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fetch_from": "mould.pattern",
+   "fieldname": "pattern",
+   "fieldtype": "Link",
+   "label": "Pattern",
+   "options": "Foundry Pattern",
+   "read_only": 1
+  },
+  {
+   "fieldname": "_cb_compact_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "mould.moulding_method",
+   "fieldname": "moulding_method",
+   "fieldtype": "Data",
+   "label": "Moulding Method",
+   "read_only": 1
+  },
+  {
+   "fieldname": "_cb_compact_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "moulds_poured",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Moulds Poured",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_cb_compact_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "pour_weight_kg",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Pour Weight (KG)",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_sb_compact_2",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "pour_temperature_c",
+   "fieldtype": "Float",
+   "label": "Pour Temperature (\u00b0C)"
+  },
+  {
+   "fieldname": "_cb_compact_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "poured_pieces",
+   "fieldtype": "Int",
+   "label": "Poured Pieces",
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_break_qc",
+   "fieldtype": "Section Break",
+   "label": "Pouring QC"
+  },
+  {
+   "default": "0",
+   "fieldname": "last_pour_of_heat",
+   "fieldtype": "Check",
+   "label": "Last Pour of Heat"
+  },
+  {
+   "fieldname": "_cb_compact_8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "qc_inspector",
+   "fieldtype": "Link",
+   "label": "QC Inspector",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "_cb_compact_9",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Pending",
+   "fieldname": "pouring_qc_result",
+   "fieldtype": "Select",
+   "label": "Pouring QC Result",
+   "options": "Pending\nApproved\nRejected"
+  },
+  {
+   "fieldname": "_cb_compact_10",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Foundry Pouring Entry",
+   "print_hide": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "pouring_velocity_section",
+   "fieldtype": "Section Break",
+   "label": "Pouring Velocity & Inoculation Details",
+   "collapsible": 1
+  },
+  {
+   "fieldname": "pouring_date",
+   "fieldtype": "Date",
+   "label": "Date",
+   "default": "Today"
+  },
+  {
+   "fieldname": "_cb_compact_11",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "item",
+   "fieldtype": "Link",
+   "label": "Item Name",
+   "options": "Item"
+  },
+  {
+   "fieldname": "_cb_compact_12",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "pouring_time",
+   "fieldtype": "Time",
+   "label": "Pouring Time"
+  },
+  {
+   "fieldname": "_cb_compact_13",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "pouring_duration_sec",
+   "fieldtype": "Float",
+   "label": "Pouring Duration (Sec)"
+  },
+  {
+   "fieldname": "_sb_compact_3",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "book_weight_kg",
+   "fieldtype": "Float",
+   "label": "Book Weight (KG)"
+  },
+  {
+   "fieldname": "_cb_compact_14",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "good_casting_weight_kg",
+   "fieldtype": "Float",
+   "label": "Good Casting Weight (KG)"
+  },
+  {
+   "fieldname": "_cb_compact_15",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "pouring_dabu",
+   "fieldtype": "Select",
+   "label": "Pouring Dabu",
+   "options": "\nHand\nCrane"
+  },
+  {
+   "fieldname": "_cb_compact_16",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "pouring_type",
+   "fieldtype": "Select",
+   "label": "Pouring Type",
+   "options": "\nSP\nDP"
+  },
+  {
+   "fieldname": "_sb_compact_4",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "molten_metal_kg",
+   "fieldtype": "Float",
+   "label": "Molten Metal (KG)"
+  },
+  {
+   "fieldname": "_cb_compact_17",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "inoculation_required_kg",
+   "fieldtype": "Float",
+   "label": "Inoculation Required (KG)"
+  },
+  {
+   "fieldname": "_cb_compact_18",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "ladle_capacity_kg",
+   "fieldtype": "Float",
+   "label": "Ladle Capacity (KG)"
+  },
+  {
+   "fieldname": "_cb_compact_19",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "ladle_marking",
+   "fieldtype": "Data",
+   "label": "Ladle Marking"
+  },
+  {
+   "fieldname": "_sb_compact_5",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-12-09 08:31:00.000000",
+ "modified_by": "Administrator",
+ "module": "Casting Foundry",
+ "name": "Foundry Pouring Entry",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "amend": 1,
+   "cancel": 1,
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "amend": 1,
+   "cancel": 1,
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Manufacturing User",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

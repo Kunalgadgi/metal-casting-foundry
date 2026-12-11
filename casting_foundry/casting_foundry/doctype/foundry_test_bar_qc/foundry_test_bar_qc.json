@@ -1,0 +1,221 @@
+{
+ "actions": [],
+ "autoname": "naming_series:",
+ "creation": "2026-12-09 08:31:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "naming_series",
+  "_cb_compact_1",
+  "heat",
+  "_cb_compact_2",
+  "metal_grade",
+  "_cb_compact_3",
+  "sample_number",
+  "_sb_compact_1",
+  "sample_date",
+  "_cb_compact_4",
+  "qc_inspector",
+  "_cb_compact_5",
+  "metal_temperature_c",
+  "_cb_compact_6",
+  "slag_condition",
+  "_sb_compact_2",
+  "result",
+  "section_break_spec",
+  "spectrometer_readings",
+  "qtm_mechanical_readings",
+  "corrective_alloy_addition",
+  "retest_of",
+  "_cb_compact_7",
+  "test_report",
+  "_cb_compact_8",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "default": "TB-.YYYY.-.#####",
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "Test Bar Number",
+   "options": "TB-.YYYY.-.#####",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_cb_compact_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "heat",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Heat Number",
+   "options": "Foundry Heat",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_cb_compact_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "heat.metal_grade",
+   "fieldname": "metal_grade",
+   "fieldtype": "Data",
+   "label": "Metal Grade",
+   "read_only": 1
+  },
+  {
+   "fieldname": "_cb_compact_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "sample_number",
+   "fieldtype": "Data",
+   "label": "Sample Number"
+  },
+  {
+   "fieldname": "_sb_compact_1",
+   "fieldtype": "Section Break"
+  },
+  {
+   "default": "Today",
+   "fieldname": "sample_date",
+   "fieldtype": "Date",
+   "label": "Sample Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_cb_compact_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "qc_inspector",
+   "fieldtype": "Link",
+   "label": "QC Inspector",
+   "options": "Employee",
+   "reqd": 1
+  },
+  {
+   "fieldname": "_cb_compact_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "metal_temperature_c",
+   "fieldtype": "Float",
+   "label": "Metal Temperature (\u00b0C)"
+  },
+  {
+   "fieldname": "_cb_compact_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "slag_condition",
+   "fieldtype": "Data",
+   "label": "Slag Condition"
+  },
+  {
+   "fieldname": "_sb_compact_2",
+   "fieldtype": "Section Break"
+  },
+  {
+   "default": "Pending",
+   "fieldname": "result",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Result",
+   "options": "Pending\nApproved\nRejected",
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_break_spec",
+   "fieldtype": "Section Break",
+   "label": "Spectrometer & QTM Readings"
+  },
+  {
+   "fieldname": "spectrometer_readings",
+   "fieldtype": "Small Text",
+   "label": "Spectrometer Chemical Readings"
+  },
+  {
+   "fieldname": "qtm_mechanical_readings",
+   "fieldtype": "Small Text",
+   "label": "QTM / Mechanical Readings"
+  },
+  {
+   "fieldname": "corrective_alloy_addition",
+   "fieldtype": "Small Text",
+   "label": "Corrective Alloy Addition (if Rejected)"
+  },
+  {
+   "fieldname": "retest_of",
+   "fieldtype": "Link",
+   "label": "Retest Of (Failed Test)",
+   "options": "Foundry Test Bar QC"
+  },
+  {
+   "fieldname": "_cb_compact_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "test_report",
+   "fieldtype": "Attach",
+   "label": "Test Report Attachment"
+  },
+  {
+   "fieldname": "_cb_compact_8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Foundry Test Bar QC",
+   "print_hide": 1,
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-12-09 08:31:00.000000",
+ "modified_by": "Administrator",
+ "module": "Casting Foundry",
+ "name": "Foundry Test Bar QC",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "amend": 1,
+   "cancel": 1,
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "amend": 1,
+   "cancel": 1,
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Quality Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

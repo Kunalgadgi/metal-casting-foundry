@@ -1,0 +1,442 @@
+{
+ "charts": [
+  {
+   "chart_name": "Heat Status Breakdown",
+   "label": "Heat Status Breakdown"
+  },
+  {
+   "chart_name": "Moulding Method Breakdown",
+   "label": "Moulding Method Breakdown"
+  }
+ ],
+ "content": "[{\"id\":\"hdr_foundry\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Casting Foundry — Smart Foundry ERP</b></span>\",\"col\":12}},{\"id\":\"nc_heat\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Active Heats\",\"col\":3}},{\"id\":\"nc_tbar\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Pending Test Bar QC\",\"col\":3}},{\"id\":\"nc_fqc\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Lots Ready for Packing\",\"col\":3}},{\"id\":\"nc_lab\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Unpaid Labour Entries\",\"col\":3}},{\"id\":\"sc_sf\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Shop Floor Process Wizard\",\"col\":3}},{\"id\":\"sc_tower\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Smart Foundry Control Tower\",\"col\":3}},{\"id\":\"sc_so\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Sales Order\",\"col\":3}},{\"id\":\"sc_wo\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Work Order\",\"col\":3}},{\"id\":\"sc_set\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Foundry Settings\",\"col\":3}},{\"id\":\"hdr_pre\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h5\\\"><b>Pattern, RM & Sand</b></span>\",\"col\":12}},{\"id\":\"sc_pat\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Foundry Pattern\",\"col\":3}},{\"id\":\"sc_preq\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Foundry Pattern Request\",\"col\":3}},{\"id\":\"sc_cmat\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Foundry Customer Material\",\"col\":3}},{\"id\":\"sc_rmqc\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Foundry Raw Material QC\",\"col\":3}},{\"id\":\"sc_sand\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Foundry Sand Batch\",\"col\":3}},{\"id\":\"hdr_melt\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h5\\\"><b>Melting, Moulding & Pouring</b></span>\",\"col\":12}},{\"id\":\"sc_heat\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Foundry Heat\",\"col\":3}},{\"id\":\"sc_tbar\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Foundry Test Bar QC\",\"col\":3}},{\"id\":\"sc_mld\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Foundry Moulding\",\"col\":3}},{\"id\":\"sc_pour\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Foundry Pouring Entry\",\"col\":3}},{\"id\":\"hdr_fin\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h5\\\"><b>Shakeout, Finishing, QC & Dispatch</b></span>\",\"col\":12}},{\"id\":\"sc_shk\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Foundry Shakeout Lot\",\"col\":3}},{\"id\":\"sc_op\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Foundry Operation Entry\",\"col\":3}},{\"id\":\"sc_lab\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Foundry Labour Entry\",\"col\":3}},{\"id\":\"sc_lt\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Foundry Load Test\",\"col\":3}},{\"id\":\"sc_fqc\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Foundry Final QC\",\"col\":3}},{\"id\":\"sc_pck\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Foundry Packing Entry\",\"col\":3}},{\"id\":\"sc_dn\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Delivery Note\",\"col\":3}},{\"id\":\"sc_si\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Sales Invoice\",\"col\":3}},{\"id\":\"card_rep\",\"type\":\"card\",\"data\":{\"card_name\":\"Foundry Reports\",\"col\":12}},{\"id\":\"ch_heat\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Heat Status Breakdown\",\"col\":6}},{\"id\":\"ch_mld\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Moulding Method Breakdown\",\"col\":6}}]",
+ "creation": "2026-12-09 08:25:00.000000",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "tool",
+ "idx": 0,
+ "indicator_color": "orange",
+ "is_hidden": 0,
+ "label": "Casting Foundry",
+ "links": [
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Foundry Reports",
+   "link_count": 8,
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Sales Order Production Tracking",
+   "link_to": "Sales Order Production Tracking",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Pattern Availability and Cost",
+   "link_to": "Pattern Availability and Cost",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Raw Material QC Summary",
+   "link_to": "Raw Material QC Summary",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Sand Batch Consumption",
+   "link_to": "Sand Batch Consumption",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Sand Recycling Report",
+   "link_to": "Sand Recycling Report",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Heat Yield and Metal Loss",
+   "link_to": "Heat Yield and Metal Loss",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Pouring Reconciliation",
+   "link_to": "Pouring Reconciliation",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Casting Lot Traceability",
+   "link_to": "Casting Lot Traceability",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Employee Wise Labour",
+   "link_to": "Employee Wise Labour",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Work Order Profitability",
+   "link_to": "Work Order Profitability",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Customer Material Balance",
+   "link_to": "Customer Material Balance",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Rejection and Remelting",
+   "link_to": "Rejection and Remelting",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Spectrometer and QTM Results",
+   "link_to": "Spectrometer and QTM Results",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Final QC Summary",
+   "link_to": "Final QC Summary",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Machine vs Manual Moulding",
+   "link_to": "Machine vs Manual Moulding",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Load Testing Summary",
+   "link_to": "Load Testing Summary",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Packing and Dispatch Summary",
+   "link_to": "Packing and Dispatch Summary",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Customer Wise Profitability",
+   "link_to": "Customer Wise Profitability",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Pattern Manufacturing",
+   "link_to": "Pattern Manufacturing",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Operation Wise Production",
+   "link_to": "Operation Wise Production",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Labour Payout Summary",
+   "link_to": "Labour Payout Summary",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Monthly Material Consumption",
+   "link_to": "Monthly Material Consumption",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Mould Wise Production",
+   "link_to": "Mould Wise Production",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Marking Wise Profitability",
+   "link_to": "Marking Wise Profitability",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Finished Goods Status",
+   "link_to": "Finished Goods Status",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-12-09 08:35:00.000000",
+ "modified_by": "Administrator",
+ "module": "Casting Foundry",
+ "name": "Casting Foundry",
+ "number_cards": [
+  {
+   "label": "Active Heats",
+   "number_card_name": "Active Heats"
+  },
+  {
+   "label": "Pending Test Bar QC",
+   "number_card_name": "Pending Test Bar QC"
+  },
+  {
+   "label": "Lots Ready for Packing",
+   "number_card_name": "Lots Ready for Packing"
+  },
+  {
+   "label": "Unpaid Labour Entries",
+   "number_card_name": "Unpaid Labour Entries"
+  }
+ ],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 1.0,
+ "shortcuts": [
+  {
+   "color": "Orange",
+   "label": "Shop Floor Process Wizard",
+   "link_to": "foundry-shop-floor",
+   "type": "Page"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "Single",
+   "label": "Foundry Settings",
+   "link_to": "Foundry Settings",
+   "type": "DocType"
+  },
+  {
+   "color": "Orange",
+   "label": "Smart Foundry Control Tower",
+   "link_to": "foundry-control-tower",
+   "type": "Page"
+  },
+  {
+   "color": "Blue",
+   "doc_view": "List",
+   "label": "Sales Order",
+   "link_to": "Sales Order",
+   "type": "DocType"
+  },
+  {
+   "color": "Blue",
+   "doc_view": "List",
+   "label": "Work Order",
+   "link_to": "Work Order",
+   "type": "DocType"
+  },
+  {
+   "color": "Cyan",
+   "doc_view": "List",
+   "label": "Foundry Pattern",
+   "link_to": "Foundry Pattern",
+   "type": "DocType"
+  },
+  {
+   "color": "Yellow",
+   "doc_view": "List",
+   "label": "Foundry Pattern Request",
+   "link_to": "Foundry Pattern Request",
+   "type": "DocType"
+  },
+  {
+   "color": "Teal",
+   "doc_view": "List",
+   "label": "Foundry Customer Material",
+   "link_to": "Foundry Customer Material",
+   "type": "DocType"
+  },
+  {
+   "color": "Green",
+   "doc_view": "List",
+   "label": "Foundry Raw Material QC",
+   "link_to": "Foundry Raw Material QC",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Foundry Sand Batch",
+   "link_to": "Foundry Sand Batch",
+   "type": "DocType"
+  },
+  {
+   "color": "Red",
+   "doc_view": "List",
+   "label": "Foundry Heat",
+   "link_to": "Foundry Heat",
+   "type": "DocType"
+  },
+  {
+   "color": "Purple",
+   "doc_view": "List",
+   "label": "Foundry Test Bar QC",
+   "link_to": "Foundry Test Bar QC",
+   "type": "DocType"
+  },
+  {
+   "color": "Blue",
+   "doc_view": "List",
+   "label": "Foundry Moulding",
+   "link_to": "Foundry Moulding",
+   "type": "DocType"
+  },
+  {
+   "color": "Orange",
+   "doc_view": "List",
+   "label": "Foundry Pouring Entry",
+   "link_to": "Foundry Pouring Entry",
+   "type": "DocType"
+  },
+  {
+   "color": "Teal",
+   "doc_view": "List",
+   "label": "Foundry Shakeout Lot",
+   "link_to": "Foundry Shakeout Lot",
+   "type": "DocType"
+  },
+  {
+   "color": "Cyan",
+   "doc_view": "List",
+   "label": "Foundry Operation Entry",
+   "link_to": "Foundry Operation Entry",
+   "type": "DocType"
+  },
+  {
+   "color": "Yellow",
+   "doc_view": "List",
+   "label": "Foundry Labour Entry",
+   "link_to": "Foundry Labour Entry",
+   "type": "DocType"
+  },
+  {
+   "color": "Purple",
+   "doc_view": "List",
+   "label": "Foundry Load Test",
+   "link_to": "Foundry Load Test",
+   "type": "DocType"
+  },
+  {
+   "color": "Green",
+   "doc_view": "List",
+   "label": "Foundry Final QC",
+   "link_to": "Foundry Final QC",
+   "type": "DocType"
+  },
+  {
+   "color": "Blue",
+   "doc_view": "List",
+   "label": "Foundry Packing Entry",
+   "link_to": "Foundry Packing Entry",
+   "type": "DocType"
+  },
+  {
+   "color": "Green",
+   "doc_view": "List",
+   "label": "Delivery Note",
+   "link_to": "Delivery Note",
+   "type": "DocType"
+  },
+  {
+   "color": "Green",
+   "doc_view": "List",
+   "label": "Sales Invoice",
+   "link_to": "Sales Invoice",
+   "type": "DocType"
+  }
+ ],
+ "title": "Casting Foundry"
+}
